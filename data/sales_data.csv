@@ -1,0 +1,1201 @@
+order_id,order_date,region,state,category,subcategory,segment,channel,quantity,unit_price,discount,sales,profit
+ORD-00001,2023-03-23,West,Rajasthan,Office,Printers,Corporate,Online,6,6230.11,0.104,33486.06,7348.37
+ORD-00002,2025-06-08,West,Gujarat,Home,Furniture,Corporate,Offline,11,7748.01,0.037,82071.71,15633.34
+ORD-00003,2025-03-20,North,Uttar Pradesh,Fashion,Footwear,Corporate,Online,1,2360.92,0.099,2128.18,564.41
+ORD-00004,2025-06-04,South,Karnataka,Electronics,Accessories,Corporate,Offline,2,16983.96,0.054,32120.48,3750.56
+ORD-00005,2023-03-11,South,Telangana,Electronics,Phones,Consumer,Online,7,19858.14,0.147,118551.0,14940.31
+ORD-00006,2024-09-02,South,Telangana,Home,Storage,Corporate,Online,4,8086.26,0.123,28354.35,5620.96
+ORD-00007,2024-12-12,East,Odisha,Fashion,Kids,Consumer,Online,1,3845.45,0.077,3550.47,1138.52
+ORD-00008,2023-05-08,West,Rajasthan,Fashion,Kids,Consumer,Online,7,3214.01,0.103,20190.6,5261.29
+ORD-00009,2025-06-15,North,Punjab,Office,Printers,Consumer,Online,10,6256.37,0.155,52896.06,10891.33
+ORD-00010,2023-09-14,East,Jharkhand,Fashion,Women,Corporate,Online,5,2173.25,0.101,9769.71,2244.83
+ORD-00011,2024-09-27,South,Kerala,Home,Furniture,Consumer,Offline,6,6842.42,0.059,38639.09,6890.96
+ORD-00012,2024-02-11,East,Odisha,Electronics,Laptops,Home Office,Offline,2,15736.3,0.061,29549.88,4696.06
+ORD-00013,2023-08-29,West,Gujarat,Home,Decor,Consumer,Online,5,8344.49,0.034,40319.17,8159.84
+ORD-00014,2025-04-03,West,Rajasthan,Electronics,Laptops,Corporate,Offline,10,18581.69,0.081,170748.53,28165.91
+ORD-00015,2023-03-28,East,Bihar,Home,Furniture,Consumer,Online,3,7570.99,0.193,18325.62,2861.0
+ORD-00016,2023-10-28,West,Maharashtra,Office,Chairs,Consumer,Online,7,5600.0,0.046,37378.77,6970.61
+ORD-00017,2024-03-02,West,Maharashtra,Home,Furniture,Consumer,Offline,2,3588.73,0.093,6507.18,1031.32
+ORD-00018,2024-06-05,East,Bihar,Home,Kitchen,Corporate,Offline,1,6746.18,0.028,6555.83,886.07
+ORD-00019,2024-08-30,East,West Bengal,Fashion,Women,Corporate,Offline,4,2050.63,0.021,8032.31,1827.29
+ORD-00020,2023-04-09,North,Haryana,Home,Kitchen,Corporate,Online,10,8490.52,0.139,73082.33,13559.39
+ORD-00021,2025-04-05,South,Telangana,Electronics,Audio,Consumer,Online,11,18431.47,0.199,162408.89,23282.91
+ORD-00022,2025-06-24,North,Uttar Pradesh,Home,Kitchen,Corporate,Online,4,8770.06,0.141,30118.57,7040.79
+ORD-00023,2023-12-13,South,Tamil Nadu,Electronics,Audio,Consumer,Offline,10,17042.03,0.153,144333.7,16008.69
+ORD-00024,2023-05-20,South,Karnataka,Fashion,Women,Consumer,Online,11,2803.82,0.19,24970.47,7086.73
+ORD-00025,2023-01-17,East,Jharkhand,Home,Furniture,Corporate,Online,5,6465.4,0.166,26967.35,4104.37
+ORD-00026,2023-07-02,West,Maharashtra,Electronics,Accessories,Consumer,Online,11,20506.89,0.147,192437.45,32345.92
+ORD-00027,2024-04-20,South,Telangana,Electronics,Audio,Consumer,Online,10,18226.22,0.131,158310.9,29920.76
+ORD-00028,2023-04-07,North,Haryana,Office,Monitors,Consumer,Offline,9,6568.09,0.14,50819.71,9459.74
+ORD-00029,2023-08-17,West,Gujarat,Home,Furniture,Corporate,Offline,9,6152.9,0.036,53373.84,9497.76
+ORD-00030,2024-07-04,West,Goa,Home,Decor,Consumer,Offline,3,9939.06,0.225,23100.76,3436.93
+ORD-00031,2024-03-09,East,Odisha,Office,Stationery,Consumer,Online,11,6782.58,0.101,67058.58,14456.75
+ORD-00032,2025-04-19,South,Tamil Nadu,Electronics,Accessories,Consumer,Online,1,19178.85,0.171,15906.25,2278.79
+ORD-00033,2025-01-25,South,Telangana,Office,Monitors,Home Office,Online,6,11065.35,0.225,51476.56,13997.54
+ORD-00034,2023-06-15,West,Gujarat,Electronics,Phones,Consumer,Online,5,20977.86,0.133,90924.59,13646.24
+ORD-00035,2024-09-20,North,Uttar Pradesh,Office,Chairs,Home Office,Offline,7,6094.44,0.065,39871.41,8203.77
+ORD-00036,2024-12-11,West,Rajasthan,Home,Storage,Consumer,Online,10,7282.42,0.135,63007.52,11303.58
+ORD-00037,2024-01-31,South,Tamil Nadu,Electronics,Laptops,Consumer,Online,9,17846.69,0.067,149801.62,19920.08
+ORD-00038,2023-10-26,West,Goa,Office,Chairs,Consumer,Online,6,9139.08,0.142,47050.76,11636.76
+ORD-00039,2024-05-19,East,Jharkhand,Electronics,Accessories,Corporate,Online,7,17523.37,0.179,100760.5,15695.29
+ORD-00040,2024-09-25,East,Bihar,Electronics,Accessories,Consumer,Offline,11,16704.3,0.156,155163.31,22610.21
+ORD-00041,2025-06-27,West,Goa,Electronics,Audio,Corporate,Online,6,16369.22,0.178,80756.0,12338.22
+ORD-00042,2024-07-15,South,Karnataka,Home,Decor,Corporate,Online,9,3698.82,0.09,30278.52,6262.83
+ORD-00043,2024-12-17,North,Haryana,Fashion,Men,Consumer,Offline,3,3461.62,0.092,9433.16,2597.45
+ORD-00044,2024-09-04,East,Odisha,Home,Decor,Consumer,Online,4,8599.72,0.067,32091.63,5983.08
+ORD-00045,2023-04-27,East,West Bengal,Office,Monitors,Corporate,Online,2,8392.13,0.163,14051.11,3481.59
+ORD-00046,2023-12-10,South,Tamil Nadu,Office,Chairs,Consumer,Online,8,5176.14,0.125,36216.67,9532.78
+ORD-00047,2024-10-20,West,Gujarat,Home,Kitchen,Consumer,Online,6,7442.04,0.049,42448.12,5645.6
+ORD-00048,2025-04-17,North,Uttar Pradesh,Electronics,Audio,Consumer,Offline,10,16344.06,0.087,149235.66,22111.45
+ORD-00049,2024-09-12,West,Goa,Electronics,Phones,Consumer,Offline,9,17015.65,0.106,136898.96,17481.52
+ORD-00050,2023-06-30,North,Delhi,Electronics,Audio,Corporate,Online,7,12165.96,0.086,77830.42,12121.16
+ORD-00051,2025-06-01,West,Maharashtra,Fashion,Footwear,Home Office,Online,6,3718.23,0.125,19529.48,4781.39
+ORD-00052,2023-07-04,South,Tamil Nadu,Fashion,Men,Consumer,Offline,3,4048.69,0.011,12013.8,3383.97
+ORD-00053,2023-03-06,East,West Bengal,Office,Stationery,Corporate,Online,5,5038.98,0.067,23519.13,4666.4
+ORD-00054,2023-03-25,East,Jharkhand,Fashion,Footwear,Consumer,Offline,7,2191.49,0.006,15245.99,4704.64
+ORD-00055,2023-08-23,East,Odisha,Electronics,Audio,Consumer,Online,11,23192.45,0.123,223617.91,32058.76
+ORD-00056,2024-03-08,North,Punjab,Home,Storage,Corporate,Online,7,5666.61,0.041,38058.93,5061.84
+ORD-00057,2024-07-02,South,Telangana,Home,Furniture,Consumer,Online,2,7556.33,0.1,13606.75,2475.01
+ORD-00058,2024-06-06,East,Bihar,Electronics,Phones,Consumer,Online,9,18015.85,0.25,121625.83,17597.39
+ORD-00059,2025-01-07,East,Bihar,Office,Chairs,Consumer,Online,3,6774.54,0.077,18750.11,4536.86
+ORD-00060,2024-12-30,West,Goa,Electronics,Phones,Consumer,Online,4,20338.87,0.028,79042.56,10508.89
+ORD-00061,2024-02-03,West,Rajasthan,Home,Storage,Consumer,Online,8,2256.75,0.093,16378.16,4201.0
+ORD-00062,2023-04-20,South,Telangana,Electronics,Audio,Corporate,Online,8,18248.69,0.116,129099.29,20217.84
+ORD-00063,2024-11-20,East,Odisha,Electronics,Phones,Home Office,Offline,11,15780.76,0.147,148107.47,19132.92
+ORD-00064,2024-05-22,East,Odisha,Home,Kitchen,Corporate,Online,1,9503.55,0.102,8535.03,1392.73
+ORD-00065,2023-08-11,West,Goa,Electronics,Phones,Consumer,Online,11,12014.35,0.081,121496.44,12706.6
+ORD-00066,2024-06-18,West,Goa,Fashion,Kids,Corporate,Offline,8,2683.05,0.03,20829.62,6128.14
+ORD-00067,2025-03-14,South,Telangana,Home,Storage,Corporate,Offline,5,6508.67,0.042,31165.98,4754.42
+ORD-00068,2024-04-05,South,Karnataka,Home,Storage,Consumer,Online,6,7534.87,0.123,39668.52,6671.54
+ORD-00069,2023-01-08,South,Karnataka,Electronics,Phones,Home Office,Online,5,14379.68,0.117,63514.98,9241.6
+ORD-00070,2023-10-08,North,Haryana,Fashion,Kids,Corporate,Online,11,2272.73,0.138,21545.75,4222.97
+ORD-00071,2023-09-17,West,Rajasthan,Office,Chairs,Consumer,Offline,9,4492.57,0.092,36722.45,9529.79
+ORD-00072,2024-02-06,North,Uttar Pradesh,Electronics,Audio,Corporate,Online,9,13870.6,0.056,117851.31,15450.81
+ORD-00073,2025-05-28,South,Telangana,Home,Storage,Home Office,Online,1,9039.12,0.089,8238.06,1415.76
+ORD-00074,2024-12-24,South,Telangana,Office,Stationery,Consumer,Online,1,4138.25,0.132,3592.97,621.64
+ORD-00075,2024-08-22,West,Maharashtra,Fashion,Footwear,Corporate,Online,10,3806.06,0.098,34331.91,9659.23
+ORD-00076,2023-08-02,West,Rajasthan,Fashion,Kids,Consumer,Offline,1,3726.38,0.028,3622.15,674.44
+ORD-00077,2024-04-23,South,Telangana,Electronics,Audio,Corporate,Online,2,17525.19,0.064,32795.57,4990.53
+ORD-00078,2023-09-08,East,Odisha,Fashion,Women,Home Office,Online,9,2196.41,0.113,17535.9,5363.19
+ORD-00079,2023-06-20,West,Goa,Home,Decor,Consumer,Offline,3,6721.32,0.163,16869.29,2540.79
+ORD-00080,2024-03-29,South,Tamil Nadu,Electronics,Laptops,Corporate,Online,5,17190.52,0.035,82909.72,11576.78
+ORD-00081,2024-04-03,East,Jharkhand,Office,Printers,Consumer,Online,10,5059.11,0.0,50591.06,12440.34
+ORD-00082,2025-04-09,East,Bihar,Electronics,Audio,Consumer,Online,3,23956.51,0.141,61735.24,9145.57
+ORD-00083,2024-06-17,West,Rajasthan,Home,Kitchen,Home Office,Offline,3,6198.65,0.058,17513.11,2933.94
+ORD-00084,2025-01-12,North,Haryana,Electronics,Laptops,Home Office,Online,8,17385.6,0.168,115773.79,11345.83
+ORD-00085,2024-11-05,North,Punjab,Electronics,Phones,Consumer,Online,3,20782.41,0.108,55629.52,6583.92
+ORD-00086,2024-04-15,East,Odisha,Electronics,Audio,Consumer,Online,8,17446.16,0.152,118302.52,16528.45
+ORD-00087,2023-09-22,North,Punjab,Electronics,Audio,Consumer,Online,1,19714.37,0.102,17694.59,2097.38
+ORD-00088,2023-10-31,East,Odisha,Home,Decor,Consumer,Offline,3,9337.89,0.094,25376.75,5107.71
+ORD-00089,2024-03-16,North,Punjab,Fashion,Women,Consumer,Online,4,2750.33,0.128,9594.18,2999.78
+ORD-00090,2023-05-07,West,Maharashtra,Electronics,Accessories,Consumer,Online,7,15448.44,0.027,105218.45,14949.41
+ORD-00091,2023-09-13,West,Rajasthan,Electronics,Accessories,Corporate,Offline,4,17251.84,0.029,66989.12,11647.58
+ORD-00092,2023-08-20,West,Goa,Home,Decor,Consumer,Offline,9,7708.07,0.142,59488.21,11760.98
+ORD-00093,2024-08-02,South,Telangana,Electronics,Phones,Consumer,Online,8,14800.4,0.204,94238.18,16615.03
+ORD-00094,2023-05-31,West,Gujarat,Office,Stationery,Consumer,Online,7,4031.75,0.14,24275.39,5388.96
+ORD-00095,2023-04-21,West,Gujarat,Electronics,Phones,Home Office,Online,5,18621.97,0.122,81730.83,11094.05
+ORD-00096,2023-04-26,North,Haryana,Electronics,Accessories,Corporate,Online,1,18978.16,0.031,18396.2,2528.07
+ORD-00097,2023-02-17,East,West Bengal,Office,Stationery,Consumer,Online,3,6620.29,0.139,17100.92,4488.68
+ORD-00098,2024-05-19,West,Rajasthan,Fashion,Kids,Consumer,Online,11,2318.13,0.091,23176.25,6735.51
+ORD-00099,2024-01-26,South,Telangana,Office,Stationery,Consumer,Offline,6,3949.03,0.056,22368.76,5683.33
+ORD-00100,2023-05-17,West,Goa,Office,Stationery,Consumer,Offline,3,6052.4,0.082,16676.55,3423.91
+ORD-00101,2023-03-22,East,Bihar,Fashion,Kids,Consumer,Online,9,1822.4,0.075,15166.82,4038.88
+ORD-00102,2025-04-04,North,Delhi,Fashion,Women,Home Office,Online,1,4078.32,0.115,3607.95,1030.09
+ORD-00103,2024-07-25,South,Karnataka,Home,Decor,Consumer,Online,7,6216.4,0.165,36316.14,6932.24
+ORD-00104,2025-05-03,South,Karnataka,Electronics,Laptops,Corporate,Online,2,19666.43,0.071,36544.2,4009.33
+ORD-00105,2024-03-07,West,Rajasthan,Electronics,Audio,Consumer,Online,6,16537.81,0.118,87550.8,12769.82
+ORD-00106,2024-04-21,North,Punjab,Office,Stationery,Consumer,Online,8,5977.83,0.109,42612.25,9229.27
+ORD-00107,2023-10-03,West,Goa,Office,Chairs,Home Office,Offline,7,6520.05,0.142,39148.13,7652.58
+ORD-00108,2023-03-07,South,Tamil Nadu,Office,Monitors,Consumer,Online,7,6069.45,0.104,38050.03,9688.61
+ORD-00109,2023-12-08,East,Bihar,Electronics,Accessories,Consumer,Online,2,17631.39,0.199,28230.9,3583.45
+ORD-00110,2024-11-24,South,Tamil Nadu,Office,Monitors,Consumer,Offline,2,4646.84,0.1,8365.69,1894.14
+ORD-00111,2023-06-18,North,Uttar Pradesh,Office,Monitors,Home Office,Online,6,8454.17,0.026,49408.2,10351.47
+ORD-00112,2024-04-29,North,Uttar Pradesh,Office,Stationery,Consumer,Online,9,5694.5,0.141,44040.12,9351.26
+ORD-00113,2023-11-26,North,Punjab,Office,Stationery,Consumer,Offline,2,7061.18,0.022,13805.23,2847.26
+ORD-00114,2023-05-30,West,Maharashtra,Electronics,Phones,Consumer,Online,11,21000.77,0.134,199945.19,26498.8
+ORD-00115,2024-08-25,North,Uttar Pradesh,Fashion,Footwear,Corporate,Online,10,2929.78,0.062,27484.86,6873.74
+ORD-00116,2023-05-20,West,Gujarat,Fashion,Kids,Corporate,Offline,7,3955.19,0.087,25290.02,5715.71
+ORD-00117,2023-09-19,East,Jharkhand,Office,Stationery,Consumer,Online,5,6062.3,0.106,27102.72,5867.63
+ORD-00118,2024-02-22,South,Karnataka,Office,Monitors,Corporate,Online,4,5257.79,0.049,19997.33,4692.29
+ORD-00119,2024-07-13,West,Rajasthan,Electronics,Laptops,Corporate,Offline,7,14489.33,0.097,91632.48,11633.91
+ORD-00120,2023-02-06,West,Rajasthan,Electronics,Laptops,Consumer,Offline,11,17725.66,0.098,175945.02,26092.31
+ORD-00121,2024-06-21,East,Bihar,Home,Storage,Corporate,Online,8,8014.26,0.12,56410.77,11265.0
+ORD-00122,2024-01-08,South,Kerala,Fashion,Kids,Consumer,Online,8,3798.07,0.095,27499.19,5788.19
+ORD-00123,2024-11-16,North,Uttar Pradesh,Electronics,Accessories,Consumer,Online,4,18849.69,0.136,65159.42,9683.11
+ORD-00124,2023-09-16,West,Rajasthan,Fashion,Footwear,Corporate,Online,11,2495.83,0.172,22724.43,7496.35
+ORD-00125,2024-04-18,South,Karnataka,Electronics,Accessories,Consumer,Offline,11,16605.57,0.12,160690.07,23543.37
+ORD-00126,2024-07-10,South,Karnataka,Home,Decor,Corporate,Online,6,5625.27,0.093,30608.78,6289.0
+ORD-00127,2023-10-16,West,Goa,Fashion,Footwear,Corporate,Offline,2,1260.42,0.154,2133.63,580.3
+ORD-00128,2024-03-14,East,Odisha,Electronics,Laptops,Consumer,Online,7,16858.82,0.177,97169.49,12288.86
+ORD-00129,2023-11-30,North,Delhi,Fashion,Women,Home Office,Online,8,1496.84,0.109,10675.07,2274.89
+ORD-00130,2024-12-07,South,Tamil Nadu,Electronics,Phones,Corporate,Offline,5,21588.25,0.092,97990.4,12737.05
+ORD-00131,2024-06-20,West,Maharashtra,Office,Printers,Corporate,Online,8,7175.84,0.106,51312.14,10279.31
+ORD-00132,2025-01-29,North,Haryana,Fashion,Footwear,Home Office,Offline,8,2439.63,0.159,16414.62,4690.2
+ORD-00133,2023-04-18,West,Gujarat,Home,Kitchen,Consumer,Online,5,5244.26,0.155,22156.05,3353.52
+ORD-00134,2024-09-05,West,Goa,Home,Kitchen,Corporate,Offline,4,5156.4,0.068,19223.52,3522.95
+ORD-00135,2024-06-03,West,Goa,Electronics,Phones,Consumer,Online,6,18007.77,0.083,99131.77,13387.51
+ORD-00136,2023-02-18,North,Delhi,Fashion,Kids,Consumer,Online,10,612.29,0.075,5661.95,1522.79
+ORD-00137,2024-02-19,West,Maharashtra,Home,Furniture,Corporate,Online,4,6857.93,0.12,24134.69,5767.85
+ORD-00138,2024-11-17,South,Karnataka,Electronics,Accessories,Corporate,Online,3,19182.72,0.101,51748.01,8352.12
+ORD-00139,2023-02-10,West,Maharashtra,Office,Printers,Consumer,Online,2,6199.1,0.12,10909.59,2930.4
+ORD-00140,2024-02-14,West,Goa,Electronics,Accessories,Corporate,Online,3,14231.69,0.071,39674.72,4837.23
+ORD-00141,2023-12-17,West,Gujarat,Electronics,Accessories,Consumer,Online,5,17707.8,0.07,82331.76,11379.74
+ORD-00142,2024-03-19,North,Uttar Pradesh,Home,Furniture,Consumer,Online,5,4887.22,0.163,20459.5,3420.7
+ORD-00143,2025-02-08,North,Punjab,Electronics,Phones,Home Office,Online,9,17647.53,0.197,127603.99,20564.37
+ORD-00144,2023-06-06,West,Goa,Electronics,Laptops,Corporate,Online,3,15683.67,0.194,37911.54,4465.07
+ORD-00145,2024-01-14,North,Delhi,Electronics,Laptops,Consumer,Offline,2,16219.16,0.036,31269.74,5582.23
+ORD-00146,2023-10-20,South,Karnataka,Fashion,Women,Home Office,Offline,3,150.0,0.011,445.01,86.22
+ORD-00147,2024-02-24,East,Odisha,Office,Stationery,Corporate,Offline,8,7408.61,0.035,57197.1,12893.7
+ORD-00148,2024-04-24,North,Punjab,Office,Stationery,Corporate,Online,7,3979.02,0.061,26159.83,5829.84
+ORD-00149,2025-01-04,South,Telangana,Electronics,Accessories,Consumer,Online,11,21192.45,0.07,216813.84,38019.46
+ORD-00150,2023-04-05,East,Odisha,Home,Storage,Home Office,Offline,7,6725.5,0.002,46982.87,9710.87
+ORD-00151,2025-06-03,East,Odisha,Fashion,Women,Consumer,Online,11,2465.32,0.207,21505.42,5585.95
+ORD-00152,2023-11-12,East,Bihar,Home,Storage,Consumer,Offline,3,6815.2,0.038,19664.64,3901.97
+ORD-00153,2023-06-15,East,West Bengal,Electronics,Accessories,Home Office,Online,2,16441.0,0.121,28897.76,3681.73
+ORD-00154,2025-04-22,West,Rajasthan,Home,Furniture,Corporate,Offline,1,3777.44,0.12,3324.93,605.59
+ORD-00155,2024-06-01,West,Goa,Office,Printers,Consumer,Online,1,5209.7,0.1,4687.32,721.85
+ORD-00156,2023-09-04,North,Haryana,Office,Stationery,Home Office,Online,11,4262.37,0.123,41134.34,6334.69
+ORD-00157,2023-12-22,West,Rajasthan,Home,Kitchen,Home Office,Online,11,2555.21,0.103,25222.82,3944.09
+ORD-00158,2024-01-23,West,Goa,Office,Stationery,Consumer,Offline,4,5634.7,0.099,20311.93,3299.54
+ORD-00159,2024-01-31,East,Bihar,Fashion,Men,Consumer,Online,2,3370.72,0.135,5833.73,1244.14
+ORD-00160,2023-02-06,South,Tamil Nadu,Electronics,Laptops,Consumer,Offline,4,18675.24,0.101,67186.14,11428.16
+ORD-00161,2023-08-12,North,Haryana,Office,Monitors,Corporate,Online,2,6790.18,0.094,12308.37,2288.51
+ORD-00162,2024-01-29,South,Telangana,Electronics,Phones,Consumer,Offline,8,17367.8,0.108,123920.81,13287.65
+ORD-00163,2025-04-11,North,Punjab,Office,Stationery,Consumer,Online,1,5261.39,0.107,4696.83,974.74
+ORD-00164,2025-04-15,West,Maharashtra,Office,Printers,Consumer,Online,4,3971.42,0.186,12924.09,3374.56
+ORD-00165,2023-04-27,East,Bihar,Office,Chairs,Home Office,Offline,7,6656.16,0.108,41570.22,8919.19
+ORD-00166,2023-04-26,West,Goa,Office,Printers,Consumer,Online,8,5703.63,0.032,44150.87,9850.41
+ORD-00167,2023-04-15,North,Haryana,Fashion,Men,Consumer,Offline,10,2011.7,0.103,18042.71,3452.26
+ORD-00168,2024-07-12,South,Telangana,Electronics,Laptops,Home Office,Offline,6,20956.33,0.064,117715.78,15176.96
+ORD-00169,2025-04-30,North,Delhi,Home,Furniture,Home Office,Online,8,7821.12,0.099,56371.03,14292.73
+ORD-00170,2024-07-24,East,Jharkhand,Office,Stationery,Consumer,Online,4,7791.88,0.169,25914.03,5725.05
+ORD-00171,2023-10-24,West,Maharashtra,Electronics,Accessories,Consumer,Online,2,20061.07,0.166,33459.55,5144.33
+ORD-00172,2024-09-05,West,Maharashtra,Office,Chairs,Consumer,Online,3,6426.51,0.116,17046.42,3502.71
+ORD-00173,2023-09-10,West,Maharashtra,Home,Kitchen,Consumer,Online,9,9301.93,0.113,74274.16,14726.05
+ORD-00174,2024-06-24,East,Jharkhand,Home,Kitchen,Consumer,Online,10,7815.84,0.115,69190.57,12366.81
+ORD-00175,2025-04-03,South,Karnataka,Office,Monitors,Corporate,Online,5,7733.33,0.084,35427.56,6795.93
+ORD-00176,2024-08-27,East,Odisha,Fashion,Women,Corporate,Online,6,1215.58,0.032,7062.85,2010.08
+ORD-00177,2023-12-19,North,Punjab,Fashion,Kids,Home Office,Online,7,1188.58,0.1,7484.15,2631.77
+ORD-00178,2023-04-11,South,Karnataka,Home,Furniture,Corporate,Offline,10,5704.82,0.124,49979.78,7163.4
+ORD-00179,2025-01-01,North,Punjab,Electronics,Laptops,Consumer,Online,10,17115.96,0.065,160068.39,23494.64
+ORD-00180,2024-10-04,East,Bihar,Fashion,Men,Corporate,Online,5,3692.63,0.137,15942.67,4322.17
+ORD-00181,2023-11-10,South,Kerala,Fashion,Men,Consumer,Online,5,2993.32,0.165,12500.38,2451.4
+ORD-00182,2023-04-30,West,Maharashtra,Fashion,Men,Consumer,Online,11,758.92,0.057,7875.65,1543.63
+ORD-00183,2024-02-07,West,Goa,Fashion,Footwear,Consumer,Online,8,578.78,0.151,3931.67,1192.58
+ORD-00184,2023-01-15,South,Kerala,Home,Decor,Consumer,Online,10,8198.76,0.036,79066.14,12926.32
+ORD-00185,2024-09-01,West,Maharashtra,Electronics,Audio,Consumer,Online,10,17408.35,0.031,168693.36,20771.54
+ORD-00186,2024-07-06,East,Odisha,Electronics,Phones,Consumer,Offline,3,17086.33,0.011,50684.66,6105.68
+ORD-00187,2024-09-03,North,Haryana,Fashion,Men,Consumer,Offline,9,1765.08,0.023,15525.8,3547.41
+ORD-00188,2023-05-08,West,Gujarat,Office,Monitors,Consumer,Online,3,6045.23,0.109,16158.85,3737.05
+ORD-00189,2024-06-11,South,Kerala,Electronics,Audio,Consumer,Online,4,18864.32,0.179,61914.11,8469.01
+ORD-00190,2025-06-25,East,Jharkhand,Electronics,Phones,Corporate,Online,5,20356.91,0.071,94583.29,12336.87
+ORD-00191,2024-02-01,South,Kerala,Fashion,Footwear,Corporate,Offline,2,2788.76,0.092,5064.79,1666.08
+ORD-00192,2024-01-11,West,Rajasthan,Fashion,Footwear,Consumer,Online,2,2218.88,0.188,3603.88,1085.99
+ORD-00193,2023-06-25,West,Maharashtra,Fashion,Footwear,Consumer,Online,2,2570.74,0.086,4698.81,1420.68
+ORD-00194,2023-08-21,West,Maharashtra,Office,Monitors,Consumer,Online,5,6083.8,0.158,25609.99,6627.65
+ORD-00195,2023-12-25,West,Rajasthan,Office,Chairs,Consumer,Online,10,3804.22,0.078,35057.39,7881.46
+ORD-00196,2025-03-02,East,West Bengal,Fashion,Men,Corporate,Online,11,2507.45,0.11,24553.19,5357.83
+ORD-00197,2023-02-12,West,Maharashtra,Electronics,Accessories,Consumer,Online,4,17702.08,0.178,58170.66,7925.65
+ORD-00198,2024-04-03,West,Goa,Office,Chairs,Corporate,Offline,3,5574.4,0.002,16695.74,3692.74
+ORD-00199,2024-02-18,West,Maharashtra,Office,Monitors,Home Office,Online,4,9236.92,0.18,30313.0,5972.42
+ORD-00200,2024-08-05,East,Odisha,Office,Stationery,Corporate,Online,4,3123.51,0.127,10910.33,2562.3
+ORD-00201,2023-08-16,West,Maharashtra,Fashion,Women,Corporate,Offline,11,1149.4,0.029,12280.14,3003.0
+ORD-00202,2023-01-23,East,Odisha,Electronics,Laptops,Home Office,Online,4,17646.51,0.164,59034.44,7601.8
+ORD-00203,2023-11-25,East,Bihar,Office,Printers,Corporate,Offline,4,6738.38,0.057,25424.95,7173.65
+ORD-00204,2023-07-16,West,Maharashtra,Electronics,Laptops,Corporate,Online,11,12186.57,0.132,116378.66,20943.63
+ORD-00205,2023-04-23,South,Tamil Nadu,Electronics,Accessories,Home Office,Offline,1,19602.48,0.074,18145.2,2046.72
+ORD-00206,2023-11-15,North,Uttar Pradesh,Office,Chairs,Consumer,Online,4,7885.17,0.05,29959.99,5936.0
+ORD-00207,2023-02-25,West,Maharashtra,Electronics,Phones,Corporate,Online,1,18093.81,0.115,16004.76,2230.3
+ORD-00208,2024-12-07,South,Kerala,Fashion,Women,Consumer,Online,5,2329.4,0.079,10726.74,3053.65
+ORD-00209,2024-01-20,North,Uttar Pradesh,Office,Stationery,Consumer,Offline,8,4961.41,0.096,35893.16,6948.33
+ORD-00210,2025-02-20,West,Maharashtra,Fashion,Kids,Consumer,Online,11,3489.27,0.151,32569.43,11458.5
+ORD-00211,2024-02-11,East,West Bengal,Electronics,Accessories,Corporate,Offline,7,15357.11,0.027,104553.69,13604.69
+ORD-00212,2024-09-14,South,Tamil Nadu,Electronics,Laptops,Corporate,Online,5,17222.53,0.097,77722.62,10998.71
+ORD-00213,2025-05-26,South,Kerala,Fashion,Women,Home Office,Online,11,1490.71,0.193,13231.12,4154.39
+ORD-00214,2024-04-27,South,Kerala,Home,Decor,Consumer,Online,11,8774.67,0.04,92621.99,18394.19
+ORD-00215,2024-01-24,North,Delhi,Electronics,Phones,Consumer,Offline,6,17185.75,0.064,96552.86,12556.31
+ORD-00216,2024-10-30,North,Uttar Pradesh,Electronics,Laptops,Consumer,Online,7,16975.88,0.125,104022.68,10366.98
+ORD-00217,2023-08-16,West,Goa,Fashion,Kids,Home Office,Offline,9,2746.42,0.08,22749.18,6205.75
+ORD-00218,2023-07-24,East,Bihar,Office,Stationery,Consumer,Online,11,2206.16,0.158,20422.24,5316.26
+ORD-00219,2023-12-12,East,Bihar,Electronics,Audio,Consumer,Offline,5,17433.86,0.117,76938.81,10320.98
+ORD-00220,2025-06-17,North,Punjab,Home,Furniture,Consumer,Online,7,6586.07,0.194,37162.58,6106.94
+ORD-00221,2024-01-22,South,Kerala,Electronics,Phones,Home Office,Online,1,18081.74,0.064,16922.98,2232.55
+ORD-00222,2023-07-27,West,Gujarat,Electronics,Laptops,Consumer,Online,8,19187.82,0.085,140392.93,19157.78
+ORD-00223,2023-01-21,West,Maharashtra,Fashion,Men,Consumer,Online,5,3421.69,0.134,14807.46,4243.87
+ORD-00224,2023-03-07,East,West Bengal,Office,Printers,Consumer,Online,7,4988.75,0.089,31806.6,5743.82
+ORD-00225,2025-05-25,West,Goa,Electronics,Laptops,Consumer,Online,9,19812.14,0.191,144233.39,18809.04
+ORD-00226,2023-07-24,South,Tamil Nadu,Home,Decor,Corporate,Offline,8,4502.08,0.107,32157.68,6696.47
+ORD-00227,2025-02-27,South,Kerala,Electronics,Accessories,Consumer,Online,7,19132.55,0.098,120869.67,14191.25
+ORD-00228,2024-02-19,East,Jharkhand,Electronics,Accessories,Consumer,Offline,11,15097.72,0.082,152520.13,20733.45
+ORD-00229,2024-10-14,West,Maharashtra,Office,Chairs,Consumer,Online,1,8142.55,0.0,8142.55,1625.83
+ORD-00230,2025-02-14,East,Bihar,Electronics,Accessories,Consumer,Offline,9,13196.24,0.136,102560.56,13527.81
+ORD-00231,2024-05-11,South,Telangana,Fashion,Footwear,Consumer,Online,5,2136.77,0.077,9862.88,3297.43
+ORD-00232,2023-07-20,North,Delhi,Office,Monitors,Home Office,Online,5,4557.09,0.056,21503.32,4798.02
+ORD-00233,2023-03-28,East,Bihar,Electronics,Audio,Consumer,Offline,10,15821.96,0.18,129732.45,17400.42
+ORD-00234,2023-11-06,North,Punjab,Home,Furniture,Consumer,Offline,10,8452.9,0.02,82849.82,14312.03
+ORD-00235,2023-06-22,North,Punjab,Home,Storage,Consumer,Online,3,7776.15,0.132,20250.97,3796.54
+ORD-00236,2024-09-19,North,Punjab,Home,Decor,Consumer,Online,6,9714.54,0.053,55199.05,11698.94
+ORD-00237,2024-11-23,North,Punjab,Electronics,Phones,Consumer,Online,9,18077.62,0.107,145225.25,17934.52
+ORD-00238,2025-01-08,North,Delhi,Home,Storage,Consumer,Online,4,7625.16,0.147,26008.93,5113.42
+ORD-00239,2025-06-12,East,West Bengal,Electronics,Audio,Corporate,Online,3,23535.38,0.097,63728.93,8030.9
+ORD-00240,2025-04-27,West,Rajasthan,Electronics,Audio,Home Office,Online,4,15222.67,0.179,49964.51,7651.52
+ORD-00241,2023-01-03,South,Tamil Nadu,Home,Storage,Consumer,Online,8,7254.88,0.119,51155.83,8756.93
+ORD-00242,2025-05-12,East,Odisha,Office,Monitors,Home Office,Online,6,5874.36,0.053,33366.63,5720.05
+ORD-00243,2023-04-28,South,Karnataka,Home,Storage,Consumer,Offline,3,8055.17,0.06,22711.86,4169.44
+ORD-00244,2023-06-20,East,West Bengal,Fashion,Women,Corporate,Online,2,3330.38,0.153,5641.64,2033.76
+ORD-00245,2024-02-24,South,Kerala,Office,Printers,Consumer,Online,1,3978.68,0.158,3348.68,601.37
+ORD-00246,2025-03-31,East,West Bengal,Electronics,Accessories,Consumer,Offline,9,16767.85,0.0,150910.66,18256.53
+ORD-00247,2024-01-15,East,Bihar,Home,Storage,Consumer,Online,10,6723.41,0.168,55923.44,10573.91
+ORD-00248,2024-05-01,North,Uttar Pradesh,Electronics,Laptops,Consumer,Online,1,17346.1,0.123,15215.56,1719.23
+ORD-00249,2025-04-12,South,Karnataka,Home,Kitchen,Consumer,Online,7,5154.12,0.128,31463.55,6894.88
+ORD-00250,2023-01-23,South,Telangana,Home,Storage,Consumer,Offline,6,7312.17,0.111,38982.47,7175.52
+ORD-00251,2023-06-04,South,Tamil Nadu,Fashion,Footwear,Consumer,Offline,6,3889.14,0.093,21168.62,4182.75
+ORD-00252,2023-03-28,South,Kerala,Electronics,Accessories,Corporate,Online,9,15381.78,0.08,127348.37,18394.09
+ORD-00253,2025-06-11,South,Telangana,Home,Furniture,Consumer,Online,10,7100.32,0.125,62101.03,12179.89
+ORD-00254,2024-01-23,West,Gujarat,Home,Decor,Consumer,Online,6,6955.17,0.13,36320.22,9184.87
+ORD-00255,2024-07-08,East,Bihar,Office,Printers,Consumer,Offline,1,6583.36,0.04,6319.63,1251.16
+ORD-00256,2024-12-16,West,Rajasthan,Electronics,Phones,Corporate,Online,10,17169.58,0.255,127879.15,18961.79
+ORD-00257,2023-12-16,East,Odisha,Home,Furniture,Corporate,Online,6,6898.39,0.157,34909.64,5790.39
+ORD-00258,2024-04-12,South,Telangana,Office,Printers,Consumer,Online,3,7219.47,0.083,19864.95,4028.4
+ORD-00259,2024-10-12,North,Haryana,Home,Storage,Home Office,Online,9,8995.54,0.261,59859.08,8457.31
+ORD-00260,2025-04-21,East,Jharkhand,Electronics,Laptops,Consumer,Online,4,14958.49,0.137,51651.54,7287.29
+ORD-00261,2024-03-11,East,Bihar,Electronics,Phones,Corporate,Online,7,13343.79,0.07,86879.16,8987.6
+ORD-00262,2024-08-20,South,Telangana,Electronics,Audio,Consumer,Online,4,19815.25,0.073,73439.56,8740.63
+ORD-00263,2024-05-10,South,Kerala,Electronics,Laptops,Consumer,Online,4,15966.52,0.093,57925.06,7894.37
+ORD-00264,2023-12-20,North,Punjab,Home,Kitchen,Consumer,Offline,11,7700.25,0.111,75339.51,12713.09
+ORD-00265,2025-06-22,East,Bihar,Home,Storage,Consumer,Online,1,7018.04,0.115,6210.29,1065.04
+ORD-00266,2023-04-26,West,Goa,Fashion,Footwear,Corporate,Offline,7,1510.31,0.092,9602.53,2612.1
+ORD-00267,2024-10-08,North,Delhi,Fashion,Footwear,Consumer,Online,10,3924.55,0.074,36348.13,8583.77
+ORD-00268,2023-11-06,South,Telangana,Fashion,Men,Consumer,Offline,3,1774.61,0.01,5268.89,1599.69
+ORD-00269,2024-07-07,South,Kerala,Fashion,Men,Consumer,Online,11,1567.08,0.116,15242.14,4700.01
+ORD-00270,2024-10-27,North,Punjab,Home,Furniture,Consumer,Online,4,8735.34,0.148,29785.89,3961.52
+ORD-00271,2025-01-23,North,Punjab,Electronics,Laptops,Consumer,Online,4,17464.31,0.028,67923.38,8859.58
+ORD-00272,2023-06-09,West,Maharashtra,Electronics,Phones,Consumer,Online,5,10340.55,0.056,48802.46,8765.41
+ORD-00273,2023-05-02,East,Odisha,Home,Kitchen,Consumer,Offline,4,7733.69,0.098,27898.52,5562.53
+ORD-00274,2023-05-07,West,Gujarat,Home,Decor,Consumer,Online,1,8924.32,0.099,8043.76,1795.37
+ORD-00275,2023-01-02,North,Uttar Pradesh,Office,Chairs,Consumer,Online,10,4397.96,0.0,43979.63,9044.63
+ORD-00276,2023-02-21,West,Gujarat,Fashion,Footwear,Consumer,Offline,6,2735.28,0.121,14420.6,3996.55
+ORD-00277,2023-09-22,South,Tamil Nadu,Fashion,Footwear,Corporate,Online,10,4510.95,0.106,40306.21,11995.84
+ORD-00278,2024-01-17,South,Karnataka,Electronics,Audio,Consumer,Online,3,12451.31,0.193,30126.07,4324.87
+ORD-00279,2024-02-17,East,Jharkhand,Electronics,Audio,Consumer,Online,2,18211.65,0.258,27012.55,4255.15
+ORD-00280,2023-02-13,South,Kerala,Electronics,Audio,Corporate,Online,7,17528.53,0.161,102995.79,12321.82
+ORD-00281,2025-06-04,South,Karnataka,Electronics,Phones,Consumer,Online,3,17906.88,0.13,46743.51,5380.7
+ORD-00282,2024-12-23,North,Delhi,Home,Decor,Consumer,Offline,4,9512.0,0.03,36902.79,6308.99
+ORD-00283,2023-06-29,East,Jharkhand,Electronics,Laptops,Consumer,Online,2,19972.27,0.065,37349.47,5041.91
+ORD-00284,2023-03-03,West,Goa,Electronics,Phones,Corporate,Online,10,16252.45,0.122,142675.09,19714.73
+ORD-00285,2023-02-23,West,Goa,Home,Decor,Consumer,Offline,3,4425.91,0.113,11771.66,2482.74
+ORD-00286,2025-05-22,East,Jharkhand,Office,Printers,Consumer,Online,2,4402.57,0.062,8259.14,1696.57
+ORD-00287,2024-03-15,South,Telangana,Home,Decor,Corporate,Offline,3,5883.91,0.037,17003.85,2310.72
+ORD-00288,2024-08-08,North,Punjab,Home,Storage,Corporate,Online,10,9521.08,0.035,91891.69,13684.65
+ORD-00289,2025-03-31,West,Gujarat,Home,Decor,Consumer,Online,10,4022.09,0.106,35958.96,8420.58
+ORD-00290,2025-02-27,South,Tamil Nadu,Electronics,Laptops,Consumer,Offline,3,17957.91,0.171,44655.78,4583.12
+ORD-00291,2023-07-25,South,Tamil Nadu,Home,Storage,Corporate,Offline,7,4318.43,0.031,29296.63,5507.29
+ORD-00292,2023-04-12,North,Delhi,Office,Chairs,Consumer,Online,10,7331.45,0.161,61513.24,18269.43
+ORD-00293,2023-06-30,North,Haryana,Office,Monitors,Corporate,Online,10,6974.04,0.079,64257.31,13266.08
+ORD-00294,2023-02-18,West,Rajasthan,Home,Decor,Consumer,Online,5,4984.94,0.054,23570.25,4374.49
+ORD-00295,2023-01-20,North,Uttar Pradesh,Electronics,Accessories,Consumer,Online,9,18040.32,0.097,146622.04,19193.14
+ORD-00296,2023-12-02,West,Goa,Office,Chairs,Corporate,Online,10,6381.08,0.158,53721.88,11322.3
+ORD-00297,2023-02-02,West,Goa,Fashion,Kids,Consumer,Online,9,2596.39,0.162,19572.71,6612.93
+ORD-00298,2024-04-09,West,Maharashtra,Home,Storage,Home Office,Online,5,8225.53,0.082,37759.27,8347.96
+ORD-00299,2023-08-10,South,Tamil Nadu,Office,Monitors,Consumer,Offline,11,6448.04,0.13,61677.04,13827.23
+ORD-00300,2023-01-23,West,Rajasthan,Fashion,Men,Consumer,Online,9,2223.59,0.09,18212.63,6405.09
+ORD-00301,2024-02-23,East,West Bengal,Electronics,Audio,Consumer,Offline,6,19388.1,0.0,116328.6,14972.17
+ORD-00302,2025-01-24,West,Goa,Electronics,Phones,Consumer,Offline,11,22732.62,0.114,221522.22,29153.04
+ORD-00303,2024-07-03,South,Telangana,Electronics,Laptops,Consumer,Online,10,18363.79,0.111,163207.86,26432.89
+ORD-00304,2024-12-01,East,Jharkhand,Electronics,Laptops,Home Office,Offline,5,19019.32,0.064,89012.99,13237.15
+ORD-00305,2024-10-05,West,Gujarat,Electronics,Phones,Corporate,Online,9,13802.22,0.115,109985.85,14396.47
+ORD-00306,2024-08-30,East,Odisha,Fashion,Men,Consumer,Online,3,3791.51,0.195,9162.1,2703.52
+ORD-00307,2023-11-17,West,Goa,Electronics,Audio,Home Office,Online,2,19098.79,0.03,37070.02,5555.19
+ORD-00308,2024-01-21,East,West Bengal,Electronics,Accessories,Home Office,Online,6,18953.18,0.079,104711.53,12540.33
+ORD-00309,2024-07-15,North,Delhi,Electronics,Audio,Corporate,Offline,11,19150.55,0.13,183330.24,24685.46
+ORD-00310,2024-06-08,South,Kerala,Fashion,Men,Home Office,Offline,8,2922.84,0.116,20678.53,4173.62
+ORD-00311,2023-03-03,South,Telangana,Home,Storage,Consumer,Online,9,9258.11,0.116,73690.15,14431.05
+ORD-00312,2023-07-25,East,West Bengal,Home,Decor,Home Office,Online,9,4870.6,0.037,42231.07,9015.32
+ORD-00313,2024-06-01,South,Karnataka,Home,Kitchen,Corporate,Online,2,5766.03,0.203,9192.57,1567.24
+ORD-00314,2024-03-06,East,Jharkhand,Office,Printers,Corporate,Online,2,8435.53,0.193,13609.72,2627.3
+ORD-00315,2023-06-05,South,Karnataka,Office,Monitors,Consumer,Offline,3,8173.37,0.064,22962.1,4645.06
+ORD-00316,2025-06-19,West,Goa,Fashion,Kids,Consumer,Offline,6,1638.85,0.152,8334.98,2165.09
+ORD-00317,2023-10-11,North,Punjab,Fashion,Men,Home Office,Online,4,2646.26,0.184,8633.91,2117.67
+ORD-00318,2023-08-16,South,Kerala,Office,Printers,Consumer,Online,1,6809.67,0.07,6335.82,1247.51
+ORD-00319,2024-01-26,North,Punjab,Fashion,Kids,Consumer,Online,6,2482.09,0.087,13593.71,4200.79
+ORD-00320,2025-03-25,North,Punjab,Electronics,Accessories,Consumer,Online,6,21914.45,0.145,112364.19,11546.35
+ORD-00321,2023-10-03,West,Rajasthan,Fashion,Men,Consumer,Offline,2,2627.05,0.0,5254.1,1347.33
+ORD-00322,2023-07-08,West,Maharashtra,Fashion,Kids,Consumer,Offline,10,2170.85,0.15,18453.2,5611.22
+ORD-00323,2024-04-24,East,Bihar,Fashion,Kids,Home Office,Online,7,3251.84,0.179,18681.33,5396.22
+ORD-00324,2023-10-15,North,Haryana,Office,Chairs,Consumer,Offline,11,5908.87,0.115,57501.61,11883.05
+ORD-00325,2024-07-03,South,Kerala,Home,Decor,Consumer,Online,6,5262.34,0.129,27507.8,6237.75
+ORD-00326,2023-04-17,South,Tamil Nadu,Fashion,Men,Consumer,Offline,8,2347.4,0.172,15548.03,3351.37
+ORD-00327,2024-02-23,East,West Bengal,Office,Chairs,Consumer,Online,10,4300.04,0.108,38345.92,11388.74
+ORD-00328,2023-11-19,North,Punjab,Electronics,Laptops,Consumer,Online,7,20548.78,0.178,118237.0,19150.5
+ORD-00329,2025-04-04,North,Delhi,Office,Stationery,Corporate,Online,5,3085.67,0.126,13489.11,3447.91
+ORD-00330,2023-01-26,South,Karnataka,Office,Chairs,Corporate,Online,4,4749.96,0.039,18255.97,3694.9
+ORD-00331,2023-02-21,South,Tamil Nadu,Fashion,Men,Corporate,Online,10,3192.91,0.168,26552.65,8077.89
+ORD-00332,2024-02-16,South,Kerala,Fashion,Women,Consumer,Online,3,2082.58,0.143,5352.6,1271.47
+ORD-00333,2024-11-22,North,Uttar Pradesh,Home,Furniture,Consumer,Online,1,7017.28,0.117,6195.01,1075.23
+ORD-00334,2024-11-30,South,Telangana,Home,Decor,Home Office,Online,9,8760.59,0.154,66720.48,13742.38
+ORD-00335,2024-09-15,East,West Bengal,Electronics,Laptops,Consumer,Online,10,15545.23,0.077,143447.66,20410.13
+ORD-00336,2024-01-10,West,Rajasthan,Home,Furniture,Consumer,Online,1,5985.07,0.102,5375.92,957.0
+ORD-00337,2023-10-29,East,Bihar,Electronics,Phones,Consumer,Online,4,20107.94,0.043,76976.13,11259.86
+ORD-00338,2023-10-28,South,Telangana,Electronics,Accessories,Consumer,Offline,2,22811.24,0.0,45622.48,8191.52
+ORD-00339,2024-10-30,North,Punjab,Electronics,Audio,Corporate,Online,2,19385.83,0.132,33671.87,5560.01
+ORD-00340,2023-12-17,South,Karnataka,Fashion,Women,Consumer,Offline,11,1901.87,0.028,20340.32,4949.77
+ORD-00341,2024-04-16,East,West Bengal,Home,Decor,Consumer,Online,3,7389.44,0.079,20419.11,4796.41
+ORD-00342,2025-02-18,East,West Bengal,Electronics,Phones,Consumer,Online,8,19582.17,0.081,143994.76,27215.01
+ORD-00343,2023-11-09,East,Bihar,Electronics,Accessories,Consumer,Offline,11,13391.13,0.046,140508.21,15678.1
+ORD-00344,2024-08-31,West,Maharashtra,Electronics,Phones,Consumer,Offline,11,15921.79,0.1,157657.13,21929.53
+ORD-00345,2023-04-25,South,Kerala,Office,Chairs,Home Office,Online,2,6254.98,0.1,11257.21,2353.09
+ORD-00346,2024-12-09,North,Punjab,Electronics,Accessories,Consumer,Offline,1,16342.07,0.047,15575.82,1695.47
+ORD-00347,2024-11-08,East,West Bengal,Home,Kitchen,Consumer,Online,2,8633.96,0.093,15659.49,2792.81
+ORD-00348,2024-06-07,South,Tamil Nadu,Office,Chairs,Corporate,Online,6,5127.02,0.214,24166.83,5315.81
+ORD-00349,2023-06-09,East,Jharkhand,Electronics,Laptops,Corporate,Online,9,20280.38,0.084,167209.66,24196.92
+ORD-00350,2023-08-09,North,Haryana,Fashion,Footwear,Consumer,Online,10,2749.14,0.052,26048.66,6952.68
+ORD-00351,2023-05-02,North,Uttar Pradesh,Electronics,Audio,Corporate,Online,6,13582.6,0.191,65923.29,8673.77
+ORD-00352,2023-08-12,East,Bihar,Electronics,Laptops,Corporate,Online,1,17669.75,0.131,15348.68,2664.55
+ORD-00353,2024-04-26,South,Telangana,Office,Monitors,Consumer,Online,5,5409.39,0.0,27046.93,4165.23
+ORD-00354,2023-08-03,North,Haryana,Electronics,Laptops,Consumer,Offline,2,14827.28,0.079,27322.86,3799.89
+ORD-00355,2023-12-11,North,Punjab,Electronics,Laptops,Home Office,Offline,8,17918.81,0.131,124513.87,16427.94
+ORD-00356,2024-07-17,West,Gujarat,Office,Monitors,Consumer,Offline,9,3579.78,0.041,30903.9,6337.77
+ORD-00357,2024-09-12,West,Goa,Office,Stationery,Consumer,Online,1,3621.54,0.098,3267.91,741.65
+ORD-00358,2024-12-14,West,Maharashtra,Electronics,Phones,Consumer,Online,7,17852.39,0.24,95035.83,12336.29
+ORD-00359,2025-04-13,South,Kerala,Fashion,Men,Consumer,Online,6,3118.92,0.218,14628.25,3144.94
+ORD-00360,2025-05-29,North,Uttar Pradesh,Home,Furniture,Corporate,Online,7,8183.41,0.238,43650.96,7854.23
+ORD-00361,2023-10-03,West,Goa,Electronics,Audio,Consumer,Online,9,18946.6,0.018,167490.35,19138.58
+ORD-00362,2024-05-13,North,Punjab,Electronics,Laptops,Consumer,Online,1,16638.26,0.157,14029.6,1563.97
+ORD-00363,2023-02-19,West,Rajasthan,Fashion,Footwear,Corporate,Online,8,3482.43,0.144,23838.15,6813.96
+ORD-00364,2024-08-12,East,Odisha,Fashion,Kids,Consumer,Online,8,1699.18,0.095,12296.77,3546.83
+ORD-00365,2025-06-28,South,Kerala,Home,Furniture,Consumer,Online,1,5505.22,0.075,5093.3,956.73
+ORD-00366,2023-06-23,East,Bihar,Office,Stationery,Home Office,Online,5,5431.58,0.179,22298.74,5052.33
+ORD-00367,2024-06-04,West,Rajasthan,Fashion,Men,Consumer,Online,7,4369.04,0.078,28205.92,8915.33
+ORD-00368,2023-06-07,South,Kerala,Fashion,Men,Home Office,Online,8,2491.96,0.034,19263.2,4375.25
+ORD-00369,2025-01-06,North,Punjab,Home,Furniture,Consumer,Online,9,8182.92,0.062,69086.61,11343.82
+ORD-00370,2025-04-15,West,Maharashtra,Fashion,Men,Corporate,Online,7,1794.27,0.211,9905.86,2301.94
+ORD-00371,2023-09-29,West,Rajasthan,Fashion,Kids,Home Office,Offline,4,3203.06,0.133,11112.93,2924.68
+ORD-00372,2023-02-06,North,Haryana,Office,Chairs,Consumer,Online,3,6423.22,0.181,15786.19,4314.8
+ORD-00373,2023-05-14,West,Maharashtra,Electronics,Phones,Consumer,Online,3,14878.14,0.137,38533.91,5544.87
+ORD-00374,2024-05-19,South,Kerala,Electronics,Accessories,Home Office,Offline,2,19032.23,0.044,36401.32,5109.86
+ORD-00375,2024-04-23,West,Goa,Electronics,Laptops,Consumer,Online,11,21164.44,0.173,192466.71,29117.54
+ORD-00376,2023-03-28,West,Rajasthan,Electronics,Audio,Consumer,Online,9,18637.98,0.1,150949.03,22313.11
+ORD-00377,2024-05-06,West,Maharashtra,Fashion,Footwear,Consumer,Offline,11,2876.65,0.073,29323.74,7088.46
+ORD-00378,2024-09-09,North,Punjab,Electronics,Phones,Consumer,Online,6,17871.08,0.147,91428.45,13865.19
+ORD-00379,2023-08-10,South,Kerala,Office,Printers,Consumer,Offline,9,3860.9,0.133,30119.29,6945.15
+ORD-00380,2023-10-01,South,Telangana,Office,Printers,Home Office,Online,6,6318.82,0.151,32174.57,7481.9
+ORD-00381,2023-09-09,West,Maharashtra,Electronics,Phones,Consumer,Online,1,15547.25,0.084,14243.8,1887.25
+ORD-00382,2023-03-14,West,Gujarat,Electronics,Laptops,Corporate,Offline,3,17710.49,0.133,46068.83,4930.72
+ORD-00383,2023-06-08,East,Bihar,Fashion,Kids,Corporate,Online,5,3494.05,0.141,14999.09,3983.77
+ORD-00384,2024-05-01,South,Tamil Nadu,Electronics,Phones,Consumer,Online,2,17846.21,0.155,30152.69,3572.23
+ORD-00385,2023-05-01,South,Karnataka,Fashion,Women,Consumer,Online,3,3784.29,0.124,9942.06,2089.99
+ORD-00386,2024-03-20,West,Gujarat,Electronics,Phones,Consumer,Online,11,19538.96,0.047,204749.12,26734.82
+ORD-00387,2024-03-05,East,Odisha,Office,Stationery,Home Office,Online,9,7334.31,0.165,55087.09,10025.71
+ORD-00388,2024-07-16,West,Maharashtra,Electronics,Audio,Consumer,Online,4,18842.39,0.078,69505.1,7760.44
+ORD-00389,2023-07-02,West,Goa,Office,Printers,Consumer,Online,1,5333.33,0.137,4602.13,914.14
+ORD-00390,2025-05-11,South,Karnataka,Home,Kitchen,Home Office,Online,6,7528.83,0.201,36111.49,6356.41
+ORD-00391,2023-12-08,North,Delhi,Home,Furniture,Corporate,Offline,2,6478.01,0.071,12034.51,2049.33
+ORD-00392,2024-06-21,East,West Bengal,Electronics,Phones,Consumer,Online,4,17000.7,0.207,53913.91,8418.15
+ORD-00393,2023-06-08,East,Jharkhand,Home,Kitchen,Corporate,Online,2,6350.19,0.069,11829.45,2174.39
+ORD-00394,2023-10-15,South,Tamil Nadu,Home,Furniture,Consumer,Offline,10,7707.56,0.077,71144.29,11991.34
+ORD-00395,2024-07-11,North,Haryana,Home,Storage,Home Office,Online,2,7825.53,0.144,13393.68,2813.54
+ORD-00396,2025-03-01,East,Bihar,Home,Storage,Consumer,Online,11,7221.16,0.174,65581.83,14073.85
+ORD-00397,2024-08-15,North,Delhi,Office,Monitors,Consumer,Online,1,6297.93,0.159,5296.93,1324.41
+ORD-00398,2024-09-23,South,Kerala,Office,Stationery,Corporate,Online,10,6034.18,0.118,53205.45,8394.55
+ORD-00399,2024-12-20,East,Jharkhand,Home,Furniture,Consumer,Online,7,4395.13,0.103,27609.6,5847.09
+ORD-00400,2023-07-31,North,Uttar Pradesh,Office,Printers,Corporate,Online,4,6319.66,0.147,21563.57,4091.42
+ORD-00401,2025-03-06,West,Rajasthan,Office,Chairs,Consumer,Online,10,4881.37,0.094,44235.97,8243.54
+ORD-00402,2025-06-16,South,Karnataka,Electronics,Accessories,Consumer,Online,7,19214.22,0.056,126980.03,17857.22
+ORD-00403,2023-05-16,South,Tamil Nadu,Fashion,Kids,Consumer,Offline,1,1974.5,0.08,1817.36,439.31
+ORD-00404,2024-09-22,North,Uttar Pradesh,Fashion,Women,Home Office,Online,11,2792.4,0.214,24145.55,6082.4
+ORD-00405,2023-11-15,North,Punjab,Fashion,Women,Corporate,Online,5,1533.67,0.034,7410.15,1827.21
+ORD-00406,2023-10-02,East,Odisha,Home,Kitchen,Consumer,Online,5,4026.81,0.095,18215.63,3668.1
+ORD-00407,2023-09-26,East,Odisha,Fashion,Women,Home Office,Online,7,4004.01,0.145,23973.2,6671.88
+ORD-00408,2024-09-30,West,Goa,Fashion,Women,Corporate,Offline,2,2558.98,0.086,4679.06,1420.95
+ORD-00409,2025-04-01,South,Telangana,Electronics,Accessories,Corporate,Offline,1,25036.12,0.099,22563.48,3172.37
+ORD-00410,2024-06-01,South,Karnataka,Office,Monitors,Home Office,Offline,8,5386.39,0.085,39412.93,6656.66
+ORD-00411,2025-02-13,North,Delhi,Fashion,Kids,Consumer,Offline,10,2541.86,0.083,23303.82,5851.58
+ORD-00412,2023-04-11,East,West Bengal,Electronics,Laptops,Consumer,Online,10,17905.61,0.041,171726.56,26581.21
+ORD-00413,2024-07-26,East,Odisha,Electronics,Audio,Corporate,Online,3,17430.59,0.159,43997.73,6253.76
+ORD-00414,2023-10-04,South,Tamil Nadu,Home,Decor,Consumer,Offline,6,9179.93,0.0,55079.6,12061.09
+ORD-00415,2024-08-12,East,Odisha,Home,Kitchen,Consumer,Offline,11,7977.19,0.0,87749.06,15309.32
+ORD-00416,2024-03-30,East,Bihar,Home,Furniture,Consumer,Offline,10,9096.06,0.124,79707.25,16720.84
+ORD-00417,2024-05-30,West,Maharashtra,Fashion,Women,Consumer,Online,10,2246.19,0.132,19495.27,6638.42
+ORD-00418,2024-02-11,South,Karnataka,Fashion,Men,Corporate,Offline,1,2280.82,0.146,1947.58,567.47
+ORD-00419,2025-03-31,West,Goa,Home,Kitchen,Corporate,Online,5,5341.4,0.146,22820.2,3429.32
+ORD-00420,2025-01-03,South,Tamil Nadu,Office,Monitors,Home Office,Offline,10,5451.94,0.102,48940.81,10136.43
+ORD-00421,2023-01-04,East,Jharkhand,Office,Stationery,Consumer,Online,3,4343.18,0.198,10444.34,2430.36
+ORD-00422,2023-08-13,South,Karnataka,Fashion,Men,Corporate,Offline,10,3676.3,0.098,33175.05,9448.35
+ORD-00423,2023-09-17,West,Rajasthan,Electronics,Accessories,Consumer,Offline,5,18880.01,0.072,87575.07,12354.27
+ORD-00424,2024-09-01,West,Rajasthan,Electronics,Phones,Home Office,Online,2,19421.11,0.083,35623.52,4101.04
+ORD-00425,2024-06-01,West,Maharashtra,Fashion,Men,Consumer,Online,8,3023.08,0.079,22281.72,6910.55
+ORD-00426,2023-01-28,East,Jharkhand,Home,Furniture,Consumer,Offline,5,8147.76,0.02,39904.34,7732.79
+ORD-00427,2024-05-07,North,Uttar Pradesh,Electronics,Laptops,Consumer,Online,8,16479.08,0.025,128523.23,18909.94
+ORD-00428,2025-03-13,South,Telangana,Fashion,Women,Consumer,Online,3,2570.61,0.117,6810.18,1995.23
+ORD-00429,2025-03-16,South,Telangana,Electronics,Accessories,Consumer,Offline,9,21368.31,0.17,159611.74,22655.36
+ORD-00430,2025-03-12,West,Maharashtra,Fashion,Men,Consumer,Online,2,3756.48,0.168,6247.69,2361.63
+ORD-00431,2023-12-04,West,Rajasthan,Home,Decor,Consumer,Online,7,8258.43,0.118,50984.38,10624.42
+ORD-00432,2023-03-26,South,Karnataka,Electronics,Laptops,Consumer,Offline,1,13368.18,0.123,11722.72,1837.8
+ORD-00433,2024-05-05,North,Delhi,Home,Furniture,Corporate,Online,10,8683.32,0.117,76690.52,18990.88
+ORD-00434,2024-10-31,East,Jharkhand,Office,Chairs,Corporate,Offline,10,8143.08,0.047,77574.23,15903.54
+ORD-00435,2024-05-31,East,Bihar,Home,Storage,Corporate,Offline,10,4510.66,0.163,37743.43,6720.39
+ORD-00436,2025-05-27,East,Jharkhand,Office,Printers,Consumer,Online,7,8461.32,0.123,51968.78,13884.74
+ORD-00437,2025-05-24,West,Goa,Electronics,Laptops,Consumer,Offline,9,22788.59,0.035,197990.01,26349.69
+ORD-00438,2024-04-10,West,Goa,Electronics,Accessories,Consumer,Online,3,14045.12,0.12,37058.99,4331.76
+ORD-00439,2023-12-06,South,Karnataka,Electronics,Laptops,Home Office,Online,2,14597.46,0.219,22810.69,2691.86
+ORD-00440,2025-06-20,West,Maharashtra,Fashion,Footwear,Consumer,Online,6,2623.1,0.098,14202.72,3350.32
+ORD-00441,2024-01-01,East,Bihar,Fashion,Footwear,Consumer,Offline,7,2422.95,0.0,16960.67,3616.71
+ORD-00442,2023-03-13,South,Telangana,Office,Printers,Consumer,Offline,3,3791.82,0.077,10494.12,1899.97
+ORD-00443,2024-07-19,East,West Bengal,Home,Furniture,Consumer,Online,2,6772.74,0.106,12108.47,2462.96
+ORD-00444,2024-05-27,East,Odisha,Electronics,Phones,Consumer,Online,1,19922.87,0.142,17088.9,2555.84
+ORD-00445,2024-02-18,East,Jharkhand,Office,Monitors,Corporate,Online,10,8496.59,0.131,73799.4,17775.94
+ORD-00446,2023-05-06,South,Karnataka,Home,Furniture,Corporate,Offline,4,6400.33,0.084,23462.33,3951.5
+ORD-00447,2024-05-23,North,Haryana,Home,Decor,Consumer,Online,9,4266.56,0.152,32578.12,8356.29
+ORD-00448,2025-05-03,West,Gujarat,Home,Kitchen,Consumer,Offline,4,6548.75,0.048,24926.93,4379.21
+ORD-00449,2023-11-22,East,Jharkhand,Fashion,Kids,Corporate,Offline,10,1355.33,0.1,12199.98,2375.45
+ORD-00450,2024-04-08,North,Punjab,Home,Decor,Consumer,Online,4,8871.59,0.166,29587.3,5997.79
+ORD-00451,2023-05-12,South,Kerala,Electronics,Accessories,Consumer,Online,10,20726.18,0.073,192093.57,23236.59
+ORD-00452,2024-09-08,South,Kerala,Electronics,Phones,Consumer,Online,7,15636.86,0.188,88925.43,15857.4
+ORD-00453,2024-06-14,West,Rajasthan,Electronics,Laptops,Home Office,Online,9,21871.81,0.101,176913.56,27451.01
+ORD-00454,2024-01-17,West,Gujarat,Office,Stationery,Home Office,Offline,1,7510.56,0.078,6928.46,1378.74
+ORD-00455,2025-02-07,East,Odisha,Home,Decor,Home Office,Online,9,7254.55,0.115,57778.81,11642.21
+ORD-00456,2023-10-11,South,Tamil Nadu,Fashion,Footwear,Consumer,Online,8,2118.54,0.083,15534.8,4308.77
+ORD-00457,2024-04-26,East,Bihar,Home,Storage,Consumer,Offline,4,6662.85,0.064,24957.77,4332.01
+ORD-00458,2023-12-19,West,Rajasthan,Fashion,Footwear,Consumer,Offline,5,4429.1,0.071,20570.77,4835.91
+ORD-00459,2023-10-15,East,West Bengal,Office,Monitors,Consumer,Offline,8,3511.07,0.076,25964.97,5667.65
+ORD-00460,2024-04-29,East,Odisha,Electronics,Laptops,Corporate,Online,4,20165.92,0.079,74254.49,11317.37
+ORD-00461,2025-01-17,North,Punjab,Electronics,Accessories,Home Office,Online,9,18025.84,0.1,146075.59,21661.7
+ORD-00462,2023-03-25,South,Telangana,Office,Chairs,Consumer,Online,8,4033.4,0.141,27721.78,7621.26
+ORD-00463,2023-02-23,South,Karnataka,Electronics,Laptops,Corporate,Online,11,14803.23,0.14,140024.27,16300.68
+ORD-00464,2023-11-11,North,Delhi,Office,Monitors,Consumer,Online,2,6582.69,0.182,10772.06,2101.24
+ORD-00465,2024-08-18,North,Haryana,Fashion,Women,Consumer,Online,1,1227.83,0.003,1224.14,288.45
+ORD-00466,2024-06-14,South,Tamil Nadu,Home,Furniture,Home Office,Offline,11,7513.67,0.112,73383.99,14562.16
+ORD-00467,2023-01-07,North,Delhi,Electronics,Phones,Consumer,Online,2,15398.5,0.045,29405.99,4952.1
+ORD-00468,2023-06-14,South,Tamil Nadu,Home,Decor,Consumer,Online,3,6493.82,0.087,17778.08,3490.0
+ORD-00469,2025-06-27,North,Delhi,Electronics,Audio,Consumer,Online,8,20220.89,0.16,135964.68,14975.56
+ORD-00470,2023-08-17,West,Maharashtra,Electronics,Laptops,Home Office,Offline,4,20747.96,0.1,74707.23,10247.04
+ORD-00471,2024-07-02,South,Kerala,Home,Storage,Consumer,Online,3,5659.48,0.155,14344.22,3231.12
+ORD-00472,2024-05-13,East,Odisha,Office,Chairs,Corporate,Online,5,4691.41,0.239,17846.29,3887.2
+ORD-00473,2024-08-25,North,Punjab,Home,Kitchen,Corporate,Offline,2,5993.69,0.039,11525.19,2488.93
+ORD-00474,2024-09-02,South,Telangana,Electronics,Laptops,Consumer,Offline,11,15513.07,0.028,165903.4,20019.53
+ORD-00475,2024-02-14,East,West Bengal,Fashion,Men,Consumer,Offline,9,2766.49,0.096,22517.24,5761.53
+ORD-00476,2025-04-10,East,Odisha,Electronics,Phones,Consumer,Online,1,14580.62,0.08,13418.48,1703.31
+ORD-00477,2023-06-02,South,Karnataka,Fashion,Women,Consumer,Online,10,2225.57,0.085,20353.2,6213.42
+ORD-00478,2025-04-21,East,West Bengal,Electronics,Accessories,Home Office,Online,9,18633.01,0.165,140067.17,20413.35
+ORD-00479,2023-05-16,East,Odisha,Office,Monitors,Consumer,Online,5,8099.32,0.138,34904.82,7974.47
+ORD-00480,2024-05-25,West,Rajasthan,Fashion,Kids,Consumer,Online,11,3370.8,0.104,33224.38,9310.06
+ORD-00481,2023-11-06,West,Gujarat,Home,Kitchen,Home Office,Online,6,5969.88,0.152,30384.23,5626.72
+ORD-00482,2024-03-16,South,Karnataka,Office,Monitors,Consumer,Online,2,4695.77,0.128,8188.64,2395.68
+ORD-00483,2024-12-13,East,West Bengal,Home,Kitchen,Consumer,Online,2,4690.49,0.072,8706.77,1617.23
+ORD-00484,2024-04-03,East,Odisha,Home,Storage,Consumer,Online,1,6841.26,0.14,5883.79,1027.1
+ORD-00485,2024-12-17,South,Tamil Nadu,Electronics,Laptops,Consumer,Online,6,19471.84,0.115,103386.22,15005.86
+ORD-00486,2024-03-08,North,Delhi,Home,Furniture,Consumer,Online,3,5681.43,0.116,15062.69,2821.56
+ORD-00487,2023-01-30,North,Haryana,Home,Furniture,Consumer,Online,10,5680.6,0.0,56806.04,10014.56
+ORD-00488,2025-05-27,East,Jharkhand,Home,Kitchen,Home Office,Online,7,6407.02,0.171,37166.05,7040.62
+ORD-00489,2025-03-14,East,Odisha,Office,Printers,Corporate,Online,11,4622.36,0.061,47756.98,11376.41
+ORD-00490,2023-05-03,South,Kerala,Home,Decor,Consumer,Online,10,7903.91,0.129,68878.82,11559.48
+ORD-00491,2025-03-27,North,Haryana,Fashion,Men,Consumer,Online,1,2526.85,0.148,2153.03,653.35
+ORD-00492,2024-11-11,East,Odisha,Electronics,Audio,Consumer,Online,8,20436.64,0.085,149648.35,18645.42
+ORD-00493,2023-03-17,East,Odisha,Office,Stationery,Corporate,Online,4,7818.11,0.105,27995.59,5961.46
+ORD-00494,2023-01-13,East,Jharkhand,Fashion,Footwear,Consumer,Online,2,1552.5,0.09,2826.95,955.74
+ORD-00495,2023-12-29,West,Rajasthan,Electronics,Phones,Consumer,Offline,6,18712.81,0.061,105431.48,17009.21
+ORD-00496,2024-05-04,North,Punjab,Home,Decor,Consumer,Offline,8,6366.53,0.153,43153.58,8228.61
+ORD-00497,2023-09-08,South,Karnataka,Electronics,Phones,Consumer,Offline,8,19140.03,0.013,151065.71,16089.67
+ORD-00498,2023-03-06,West,Gujarat,Office,Monitors,Consumer,Offline,10,4156.33,0.075,38433.81,8639.52
+ORD-00499,2024-03-29,West,Rajasthan,Fashion,Footwear,Home Office,Online,2,1536.18,0.094,2782.16,826.91
+ORD-00500,2025-01-05,East,Odisha,Office,Chairs,Corporate,Online,4,3449.38,0.238,10516.61,2303.61
+ORD-00501,2023-02-07,West,Goa,Office,Stationery,Consumer,Offline,10,7479.49,0.109,66656.11,11834.53
+ORD-00502,2024-07-05,West,Rajasthan,Fashion,Women,Consumer,Online,5,2786.46,0.08,12824.06,2519.35
+ORD-00503,2023-08-17,East,West Bengal,Home,Storage,Consumer,Online,5,8795.4,0.103,39455.17,7534.91
+ORD-00504,2024-05-19,North,Haryana,Fashion,Men,Corporate,Online,3,3741.85,0.18,9199.61,2760.35
+ORD-00505,2023-01-19,West,Goa,Office,Printers,Consumer,Online,8,4759.18,0.141,32707.36,7624.37
+ORD-00506,2023-02-23,North,Haryana,Office,Stationery,Consumer,Offline,11,4270.21,0.15,39908.21,9878.85
+ORD-00507,2024-09-11,North,Punjab,Electronics,Phones,Consumer,Offline,10,15878.69,0.028,154409.06,18219.79
+ORD-00508,2023-04-27,West,Goa,Office,Monitors,Home Office,Online,6,8638.19,0.107,46303.4,9524.47
+ORD-00509,2024-03-25,West,Maharashtra,Office,Monitors,Consumer,Online,7,8720.05,0.102,54843.07,12593.6
+ORD-00510,2024-11-07,West,Goa,Fashion,Kids,Consumer,Online,2,2070.16,0.08,3808.95,1121.32
+ORD-00511,2025-03-13,North,Punjab,Electronics,Accessories,Corporate,Online,5,18984.31,0.101,85367.22,13324.96
+ORD-00512,2024-10-21,West,Rajasthan,Home,Kitchen,Consumer,Offline,3,8276.57,0.057,23419.08,3966.96
+ORD-00513,2025-01-21,East,West Bengal,Electronics,Accessories,Corporate,Online,3,14065.35,0.077,38958.98,6502.57
+ORD-00514,2024-08-18,South,Telangana,Electronics,Audio,Corporate,Offline,9,17529.52,0.058,148641.86,23019.87
+ORD-00515,2025-04-05,East,Bihar,Home,Storage,Home Office,Online,6,7538.0,0.001,45178.35,9004.02
+ORD-00516,2023-12-05,East,Odisha,Fashion,Footwear,Consumer,Online,6,2452.65,0.151,12498.91,3215.13
+ORD-00517,2024-04-14,East,West Bengal,Home,Furniture,Consumer,Online,7,5506.84,0.098,34774.95,7642.99
+ORD-00518,2023-05-06,West,Goa,Office,Stationery,Consumer,Online,5,8751.41,0.171,36271.21,8670.71
+ORD-00519,2023-11-13,South,Karnataka,Electronics,Phones,Home Office,Offline,7,20804.46,0.076,134571.31,16596.44
+ORD-00520,2023-04-10,South,Kerala,Electronics,Phones,Home Office,Online,10,19297.76,0.11,171746.49,19904.39
+ORD-00521,2024-09-12,North,Haryana,Electronics,Accessories,Corporate,Online,8,16880.33,0.218,105639.21,15571.4
+ORD-00522,2024-01-14,West,Maharashtra,Electronics,Laptops,Home Office,Online,8,19120.77,0.111,135980.57,18645.42
+ORD-00523,2023-03-11,North,Uttar Pradesh,Fashion,Women,Consumer,Online,8,517.58,0.044,3957.13,1086.0
+ORD-00524,2025-01-25,West,Goa,Electronics,Laptops,Consumer,Offline,10,16269.96,0.116,143807.97,18035.01
+ORD-00525,2025-06-29,East,Jharkhand,Office,Chairs,Consumer,Online,1,4064.24,0.074,3764.13,683.78
+ORD-00526,2023-11-23,North,Uttar Pradesh,Electronics,Accessories,Corporate,Online,6,17878.79,0.097,96897.25,12170.51
+ORD-00527,2025-02-23,North,Punjab,Home,Storage,Corporate,Online,10,4283.8,0.191,34638.12,6447.82
+ORD-00528,2025-03-11,East,Odisha,Electronics,Accessories,Consumer,Online,9,18778.52,0.138,145624.18,24540.86
+ORD-00529,2024-01-10,East,West Bengal,Fashion,Kids,Corporate,Online,11,2653.59,0.05,27716.13,7540.8
+ORD-00530,2024-05-17,West,Gujarat,Home,Furniture,Corporate,Offline,1,7289.05,0.175,6010.57,1222.89
+ORD-00531,2023-06-20,North,Punjab,Home,Storage,Consumer,Online,8,6940.54,0.069,51693.89,9971.09
+ORD-00532,2025-06-12,North,Delhi,Fashion,Men,Corporate,Online,1,1808.22,0.108,1613.56,360.7
+ORD-00533,2023-12-28,North,Punjab,Office,Monitors,Consumer,Online,10,6381.8,0.139,54941.94,11990.45
+ORD-00534,2025-01-11,North,Delhi,Home,Storage,Consumer,Offline,7,6496.1,0.201,36317.53,5751.95
+ORD-00535,2025-02-06,North,Punjab,Electronics,Audio,Consumer,Online,8,18644.24,0.094,135108.27,21066.28
+ORD-00536,2024-09-10,East,Bihar,Fashion,Men,Home Office,Online,6,2553.18,0.088,13971.8,4906.03
+ORD-00537,2025-06-04,East,West Bengal,Electronics,Phones,Home Office,Online,3,15575.45,0.136,40363.48,4487.04
+ORD-00538,2023-06-15,South,Telangana,Office,Printers,Corporate,Online,8,7954.1,0.055,60157.37,14816.71
+ORD-00539,2023-04-07,West,Maharashtra,Electronics,Audio,Corporate,Online,9,17344.05,0.112,138686.6,23121.42
+ORD-00540,2023-10-22,East,Odisha,Home,Kitchen,Home Office,Online,3,6537.75,0.033,18964.85,3032.42
+ORD-00541,2024-03-10,North,Delhi,Electronics,Laptops,Consumer,Online,6,18471.78,0.085,101433.11,17249.82
+ORD-00542,2023-09-05,North,Haryana,Electronics,Audio,Consumer,Online,3,18915.84,0.074,52532.76,7686.33
+ORD-00543,2024-06-05,West,Rajasthan,Electronics,Audio,Consumer,Online,3,19411.78,0.121,51185.36,5016.17
+ORD-00544,2025-02-09,West,Goa,Office,Stationery,Consumer,Online,2,4760.79,0.138,8208.38,2288.29
+ORD-00545,2023-05-29,North,Punjab,Home,Decor,Corporate,Online,5,6509.26,0.152,27592.51,4665.31
+ORD-00546,2025-03-08,West,Maharashtra,Electronics,Phones,Consumer,Online,8,18447.23,0.152,125130.12,18690.0
+ORD-00547,2023-11-08,West,Gujarat,Office,Monitors,Consumer,Online,4,7880.09,0.138,27166.45,5171.55
+ORD-00548,2024-02-18,East,West Bengal,Fashion,Footwear,Consumer,Online,10,2633.86,0.184,21481.64,5748.51
+ORD-00549,2025-03-21,West,Gujarat,Home,Storage,Consumer,Online,3,8357.63,0.197,20126.13,3961.67
+ORD-00550,2023-05-03,South,Tamil Nadu,Home,Kitchen,Consumer,Online,9,6424.54,0.137,49927.43,11166.02
+ORD-00551,2025-02-14,South,Karnataka,Home,Decor,Consumer,Online,3,7303.42,0.067,20439.96,4639.18
+ORD-00552,2024-05-10,West,Gujarat,Fashion,Women,Corporate,Online,3,1900.59,0.092,5174.58,1809.41
+ORD-00553,2024-08-04,North,Uttar Pradesh,Fashion,Footwear,Corporate,Online,4,2560.71,0.162,8580.36,3065.41
+ORD-00554,2023-04-30,South,Telangana,Electronics,Accessories,Consumer,Online,1,13600.23,0.042,13032.51,1579.21
+ORD-00555,2025-04-19,North,Delhi,Home,Decor,Consumer,Offline,3,6031.28,0.156,15271.63,2502.84
+ORD-00556,2024-05-11,West,Goa,Home,Storage,Home Office,Online,6,5775.85,0.129,30201.86,5535.0
+ORD-00557,2023-03-19,East,Bihar,Fashion,Men,Corporate,Online,8,1719.17,0.124,12054.47,3060.84
+ORD-00558,2023-01-05,South,Karnataka,Electronics,Audio,Corporate,Online,4,24301.77,0.164,81237.49,13598.42
+ORD-00559,2023-12-29,West,Goa,Electronics,Audio,Corporate,Online,2,19395.55,0.128,33842.29,4933.7
+ORD-00560,2024-09-16,West,Goa,Electronics,Phones,Consumer,Online,2,22035.28,0.125,38559.76,4893.7
+ORD-00561,2023-05-24,North,Punjab,Home,Furniture,Corporate,Offline,1,6051.32,0.135,5232.22,985.93
+ORD-00562,2024-01-08,North,Haryana,Fashion,Footwear,Home Office,Online,6,2415.5,0.174,11971.84,3356.13
+ORD-00563,2025-06-30,East,Jharkhand,Fashion,Kids,Consumer,Online,5,2879.97,0.103,12922.84,3180.53
+ORD-00564,2024-10-04,West,Gujarat,Fashion,Footwear,Corporate,Online,10,1974.83,0.202,15762.66,4988.58
+ORD-00565,2024-09-08,West,Goa,Electronics,Phones,Consumer,Online,1,17108.47,0.132,14844.08,2430.26
+ORD-00566,2025-03-12,South,Karnataka,Electronics,Accessories,Corporate,Online,2,17270.57,0.232,26524.41,2599.39
+ORD-00567,2023-03-09,West,Gujarat,Electronics,Phones,Home Office,Online,8,17323.32,0.114,122731.93,16912.4
+ORD-00568,2024-07-28,North,Uttar Pradesh,Electronics,Audio,Corporate,Online,9,15373.34,0.033,133853.11,21174.8
+ORD-00569,2025-04-17,East,Odisha,Electronics,Laptops,Corporate,Online,8,20135.96,0.071,149706.68,19241.38
+ORD-00570,2024-04-18,South,Karnataka,Home,Decor,Corporate,Online,2,7588.82,0.071,14107.0,3106.4
+ORD-00571,2025-01-26,North,Delhi,Home,Decor,Home Office,Online,11,8046.32,0.108,78937.29,16606.64
+ORD-00572,2023-09-13,North,Punjab,Electronics,Audio,Home Office,Offline,6,21068.23,0.037,121670.33,16942.31
+ORD-00573,2025-03-17,West,Maharashtra,Home,Decor,Home Office,Online,3,4238.98,0.0,12716.95,2681.9
+ORD-00574,2024-09-14,North,Punjab,Office,Chairs,Corporate,Offline,4,6812.12,0.058,25678.23,5023.74
+ORD-00575,2025-06-21,South,Kerala,Electronics,Phones,Home Office,Online,3,14679.01,0.219,34399.58,4379.16
+ORD-00576,2023-11-08,South,Karnataka,Fashion,Footwear,Corporate,Online,7,2464.21,0.129,15028.78,2945.64
+ORD-00577,2025-03-11,East,Jharkhand,Electronics,Accessories,Home Office,Online,3,21674.31,0.091,59124.74,9218.71
+ORD-00578,2024-06-26,North,Haryana,Fashion,Footwear,Corporate,Online,8,1315.9,0.023,10288.94,2410.96
+ORD-00579,2024-07-24,North,Uttar Pradesh,Office,Stationery,Consumer,Online,8,6726.46,0.129,46849.87,8756.63
+ORD-00580,2024-10-13,East,West Bengal,Electronics,Laptops,Consumer,Online,1,19576.53,0.083,17949.29,2522.15
+ORD-00581,2025-01-08,North,Delhi,Office,Printers,Corporate,Online,1,3361.4,0.088,3066.22,621.04
+ORD-00582,2024-02-29,North,Uttar Pradesh,Electronics,Accessories,Consumer,Online,4,15824.07,0.124,55426.92,6712.85
+ORD-00583,2023-07-04,West,Gujarat,Electronics,Phones,Home Office,Offline,6,15002.47,0.028,87499.48,10861.84
+ORD-00584,2023-11-21,West,Gujarat,Home,Decor,Consumer,Online,7,7435.2,0.089,47435.93,8636.5
+ORD-00585,2024-08-19,South,Kerala,Fashion,Footwear,Corporate,Online,3,3003.43,0.047,8590.08,2007.59
+ORD-00586,2023-08-03,West,Maharashtra,Electronics,Audio,Consumer,Online,6,18770.44,0.098,101617.59,9958.52
+ORD-00587,2024-05-02,West,Gujarat,Fashion,Kids,Corporate,Online,5,1634.13,0.094,7399.75,2042.45
+ORD-00588,2023-10-21,West,Goa,Electronics,Audio,Corporate,Online,6,18255.78,0.034,105860.16,14706.28
+ORD-00589,2025-05-17,West,Maharashtra,Electronics,Phones,Consumer,Online,5,14462.08,0.176,59574.53,9836.69
+ORD-00590,2023-08-13,West,Maharashtra,Office,Chairs,Consumer,Online,3,9116.57,0.147,23334.36,4836.45
+ORD-00591,2023-02-21,East,Bihar,Fashion,Kids,Consumer,Online,8,2030.54,0.107,14509.78,3601.47
+ORD-00592,2023-05-28,South,Kerala,Fashion,Men,Consumer,Online,4,3259.78,0.176,10737.74,2632.33
+ORD-00593,2025-05-09,East,Bihar,Electronics,Audio,Consumer,Online,2,19522.23,0.075,36124.1,4554.15
+ORD-00594,2023-11-16,South,Karnataka,Electronics,Audio,Consumer,Offline,11,16976.34,0.025,182157.45,23018.39
+ORD-00595,2025-01-15,South,Tamil Nadu,Home,Storage,Consumer,Offline,1,6007.68,0.087,5482.56,1072.97
+ORD-00596,2024-05-21,West,Goa,Home,Storage,Consumer,Online,4,10040.86,0.048,38233.15,7721.4
+ORD-00597,2025-01-20,South,Kerala,Office,Monitors,Consumer,Online,9,4985.03,0.086,41000.76,9600.27
+ORD-00598,2024-11-18,North,Haryana,Fashion,Footwear,Consumer,Online,1,2267.84,0.105,2029.66,508.92
+ORD-00599,2024-12-27,East,Bihar,Home,Furniture,Consumer,Offline,6,7483.27,0.119,39554.45,5778.47
+ORD-00600,2025-06-09,South,Karnataka,Office,Chairs,Consumer,Online,6,4318.91,0.094,23465.19,4240.42
+ORD-00601,2023-02-05,East,Bihar,Office,Printers,Consumer,Offline,1,1276.5,0.074,1182.09,240.75
+ORD-00602,2025-03-28,North,Haryana,Electronics,Audio,Consumer,Online,6,17868.2,0.171,88909.13,9700.33
+ORD-00603,2023-10-09,South,Tamil Nadu,Office,Printers,Home Office,Online,10,6676.93,0.03,64793.74,9978.24
+ORD-00604,2024-01-14,South,Kerala,Electronics,Audio,Corporate,Online,4,20548.77,0.141,70608.85,10105.02
+ORD-00605,2025-03-23,North,Delhi,Electronics,Phones,Consumer,Online,5,18182.17,0.122,79845.15,9420.37
+ORD-00606,2024-08-22,South,Tamil Nadu,Office,Printers,Consumer,Offline,1,2185.61,0.125,1913.4,359.29
+ORD-00607,2024-11-08,North,Delhi,Office,Monitors,Home Office,Online,3,6070.28,0.141,15647.29,3478.53
+ORD-00608,2023-11-11,East,West Bengal,Electronics,Laptops,Consumer,Online,6,17447.95,0.156,88407.34,14799.33
+ORD-00609,2024-11-09,North,Uttar Pradesh,Electronics,Laptops,Home Office,Offline,4,14649.48,0.08,53913.51,7718.23
+ORD-00610,2024-01-05,South,Karnataka,Electronics,Laptops,Consumer,Online,2,15805.61,0.2,25279.18,4092.43
+ORD-00611,2025-05-03,North,Delhi,Electronics,Phones,Consumer,Offline,1,19521.97,0.071,18143.72,2328.06
+ORD-00612,2025-04-14,East,Bihar,Electronics,Laptops,Consumer,Online,2,17500.36,0.085,32039.31,4925.52
+ORD-00613,2025-04-03,South,Telangana,Fashion,Women,Consumer,Online,7,2931.86,0.189,16651.15,4846.55
+ORD-00614,2023-04-04,South,Karnataka,Fashion,Women,Home Office,Online,9,2014.43,0.104,16247.3,4831.4
+ORD-00615,2025-06-21,East,Odisha,Electronics,Accessories,Home Office,Online,3,20697.47,0.036,59862.69,8522.44
+ORD-00616,2023-02-15,North,Punjab,Office,Monitors,Corporate,Offline,10,5850.0,0.082,53683.63,13499.14
+ORD-00617,2025-04-27,East,Bihar,Fashion,Men,Home Office,Online,11,2452.08,0.046,25732.45,8951.9
+ORD-00618,2025-06-18,North,Uttar Pradesh,Home,Storage,Corporate,Online,4,8626.12,0.232,26513.6,5586.48
+ORD-00619,2025-05-09,West,Goa,Office,Monitors,Consumer,Online,10,8508.34,0.033,82278.99,16293.18
+ORD-00620,2023-03-26,East,Odisha,Electronics,Laptops,Home Office,Online,7,15306.93,0.131,93064.0,14233.83
+ORD-00621,2025-06-26,South,Telangana,Fashion,Women,Consumer,Online,6,2794.84,0.149,14278.67,4845.18
+ORD-00622,2023-02-06,South,Tamil Nadu,Fashion,Footwear,Consumer,Online,10,2727.11,0.096,24650.81,5933.43
+ORD-00623,2024-12-02,South,Tamil Nadu,Fashion,Women,Corporate,Online,5,1297.67,0.139,5586.57,1737.92
+ORD-00624,2023-05-27,East,Bihar,Office,Stationery,Consumer,Online,4,8153.7,0.164,27259.13,6538.13
+ORD-00625,2023-12-10,North,Haryana,Fashion,Kids,Corporate,Online,6,2544.03,0.106,13642.61,4030.3
+ORD-00626,2025-04-12,West,Goa,Office,Monitors,Consumer,Online,7,4873.06,0.108,30425.11,5807.39
+ORD-00627,2025-02-12,North,Uttar Pradesh,Office,Chairs,Home Office,Online,5,7480.01,0.173,30939.28,6950.13
+ORD-00628,2024-12-16,South,Telangana,Electronics,Accessories,Corporate,Offline,7,17757.35,0.151,105492.62,17628.37
+ORD-00629,2024-06-18,West,Maharashtra,Fashion,Men,Corporate,Online,3,2715.24,0.146,6955.15,2211.33
+ORD-00630,2023-08-06,South,Karnataka,Office,Stationery,Consumer,Offline,7,2393.94,0.117,14796.38,2743.09
+ORD-00631,2023-10-09,South,Karnataka,Fashion,Women,Consumer,Offline,3,2610.98,0.056,7390.72,1836.15
+ORD-00632,2023-07-03,South,Kerala,Home,Furniture,Consumer,Offline,2,7477.49,0.099,13474.93,2087.5
+ORD-00633,2024-06-25,North,Haryana,Home,Decor,Consumer,Offline,6,10883.96,0.085,59745.0,13148.64
+ORD-00634,2023-05-15,West,Goa,Electronics,Audio,Corporate,Offline,11,15976.21,0.129,152995.24,23985.28
+ORD-00635,2023-01-23,South,Tamil Nadu,Fashion,Women,Consumer,Offline,3,1615.79,0.028,4710.1,1345.34
+ORD-00636,2023-03-25,West,Maharashtra,Electronics,Laptops,Corporate,Offline,9,13171.16,0.093,107555.31,15795.47
+ORD-00637,2024-01-03,South,Kerala,Home,Decor,Consumer,Online,6,5697.14,0.146,29180.94,6009.11
+ORD-00638,2024-11-12,North,Delhi,Fashion,Women,Consumer,Offline,3,1545.86,0.12,4082.07,1231.17
+ORD-00639,2023-09-26,North,Punjab,Fashion,Footwear,Consumer,Online,8,2427.64,0.087,17739.5,4083.09
+ORD-00640,2023-03-30,West,Maharashtra,Fashion,Men,Consumer,Online,2,3392.29,0.079,6250.97,1749.0
+ORD-00641,2023-12-27,South,Telangana,Office,Printers,Home Office,Offline,10,6247.72,0.176,51469.92,10234.54
+ORD-00642,2023-05-11,West,Rajasthan,Electronics,Audio,Home Office,Online,4,22454.74,0.158,75671.57,11082.05
+ORD-00643,2024-05-19,South,Telangana,Home,Furniture,Consumer,Online,4,9221.04,0.104,33041.97,6041.81
+ORD-00644,2025-03-08,West,Goa,Home,Kitchen,Consumer,Online,2,9444.05,0.177,15539.25,2398.05
+ORD-00645,2024-07-20,North,Punjab,Electronics,Phones,Consumer,Online,4,16402.15,0.079,60453.59,8828.25
+ORD-00646,2023-08-16,West,Goa,Electronics,Phones,Home Office,Offline,3,13592.29,0.139,35091.88,4448.73
+ORD-00647,2025-02-02,South,Karnataka,Fashion,Footwear,Consumer,Online,6,2527.68,0.066,14169.07,4268.16
+ORD-00648,2023-12-03,North,Haryana,Home,Furniture,Consumer,Offline,7,4370.8,0.111,27211.23,5617.8
+ORD-00649,2025-03-21,South,Telangana,Home,Furniture,Consumer,Online,4,8144.86,0.089,29690.68,5061.94
+ORD-00650,2025-03-12,South,Tamil Nadu,Office,Printers,Consumer,Online,5,4044.24,0.171,16764.56,3168.97
+ORD-00651,2025-03-03,North,Haryana,Office,Stationery,Consumer,Online,8,3606.2,0.156,24337.81,5311.78
+ORD-00652,2024-04-02,North,Uttar Pradesh,Fashion,Men,Corporate,Offline,10,2644.85,0.07,24596.65,5688.54
+ORD-00653,2024-11-04,East,Odisha,Home,Storage,Consumer,Online,11,7998.71,0.165,73471.52,15128.25
+ORD-00654,2024-07-13,East,West Bengal,Home,Furniture,Home Office,Online,7,8290.85,0.194,46786.22,9385.1
+ORD-00655,2024-01-10,North,Punjab,Office,Chairs,Consumer,Online,1,4089.85,0.076,3779.36,910.71
+ORD-00656,2023-02-22,East,West Bengal,Fashion,Footwear,Corporate,Online,4,3775.25,0.16,12679.19,3973.99
+ORD-00657,2025-06-04,East,Jharkhand,Home,Furniture,Consumer,Online,2,6668.11,0.093,12099.01,2569.07
+ORD-00658,2024-07-14,East,Jharkhand,Electronics,Accessories,Consumer,Online,4,16767.44,0.009,66484.12,7785.03
+ORD-00659,2024-01-18,East,Bihar,Fashion,Women,Consumer,Online,2,2883.14,0.14,4958.32,1390.9
+ORD-00660,2023-12-24,South,Kerala,Electronics,Audio,Consumer,Online,7,16991.76,0.124,104223.33,17711.33
+ORD-00661,2024-10-30,East,West Bengal,Electronics,Laptops,Consumer,Offline,9,17599.06,0.01,156886.44,22290.63
+ORD-00662,2024-12-30,East,West Bengal,Home,Furniture,Consumer,Offline,2,6930.48,0.088,12636.72,2403.12
+ORD-00663,2024-09-23,West,Goa,Office,Monitors,Consumer,Online,3,6667.78,0.15,17000.48,3064.63
+ORD-00664,2024-04-15,South,Telangana,Home,Storage,Consumer,Online,10,5391.83,0.156,45510.76,8442.08
+ORD-00665,2024-11-22,North,Haryana,Fashion,Men,Home Office,Online,1,1978.72,0.053,1874.18,652.67
+ORD-00666,2023-04-07,North,Delhi,Office,Monitors,Consumer,Offline,10,8414.01,0.019,82511.51,16923.29
+ORD-00667,2024-08-29,East,West Bengal,Office,Printers,Home Office,Online,7,5851.34,0.14,35214.31,7195.75
+ORD-00668,2024-07-15,West,Rajasthan,Electronics,Laptops,Corporate,Offline,3,15362.89,0.052,43673.7,5946.21
+ORD-00669,2023-10-29,North,Punjab,Office,Stationery,Corporate,Offline,9,7682.43,0.1,62251.38,13910.5
+ORD-00670,2024-08-16,North,Punjab,Office,Stationery,Home Office,Online,8,9041.68,0.187,58799.2,14163.77
+ORD-00671,2023-03-01,West,Maharashtra,Fashion,Women,Corporate,Offline,4,2922.58,0.126,10216.57,2435.46
+ORD-00672,2025-03-29,West,Goa,Office,Stationery,Consumer,Online,11,5815.11,0.122,56189.33,13238.12
+ORD-00673,2023-10-24,East,West Bengal,Home,Furniture,Consumer,Online,8,7643.7,0.0,61149.64,12793.09
+ORD-00674,2023-03-14,West,Gujarat,Fashion,Kids,Corporate,Offline,4,2492.22,0.0,9968.86,2829.17
+ORD-00675,2023-10-21,North,Punjab,Fashion,Men,Consumer,Offline,10,4074.78,0.136,35186.57,6568.76
+ORD-00676,2023-03-21,North,Uttar Pradesh,Electronics,Phones,Home Office,Offline,9,14424.37,0.119,114389.44,16585.56
+ORD-00677,2023-04-17,East,Odisha,Electronics,Phones,Corporate,Online,8,18947.19,0.132,131537.16,17685.01
+ORD-00678,2024-04-18,West,Gujarat,Fashion,Kids,Consumer,Online,9,1917.92,0.146,14738.62,3783.12
+ORD-00679,2023-12-02,North,Punjab,Home,Storage,Consumer,Offline,6,7612.63,0.092,41492.93,8444.01
+ORD-00680,2024-10-15,South,Tamil Nadu,Home,Kitchen,Corporate,Offline,5,4225.72,0.157,17819.22,3877.85
+ORD-00681,2024-03-28,North,Punjab,Electronics,Accessories,Consumer,Offline,5,19647.28,0.19,79566.05,10977.09
+ORD-00682,2024-09-03,East,Bihar,Electronics,Audio,Consumer,Online,10,19497.09,0.121,171376.38,20412.02
+ORD-00683,2024-07-12,South,Kerala,Home,Decor,Home Office,Offline,10,1988.95,0.099,17917.63,4366.08
+ORD-00684,2023-07-20,West,Goa,Electronics,Audio,Consumer,Offline,3,19181.13,0.088,52501.72,7817.8
+ORD-00685,2025-05-03,South,Karnataka,Electronics,Accessories,Corporate,Offline,11,20868.44,0.013,226516.55,21088.69
+ORD-00686,2024-09-05,North,Delhi,Electronics,Accessories,Consumer,Online,8,19130.64,0.153,129619.43,13296.83
+ORD-00687,2024-05-12,East,Odisha,Fashion,Men,Consumer,Online,3,3281.63,0.029,9558.76,2073.83
+ORD-00688,2023-07-23,South,Tamil Nadu,Electronics,Laptops,Home Office,Online,2,20871.24,0.076,38554.16,5590.74
+ORD-00689,2024-05-03,West,Rajasthan,Fashion,Men,Consumer,Offline,5,1963.87,0.176,8087.51,2039.17
+ORD-00690,2024-04-27,East,West Bengal,Fashion,Footwear,Home Office,Online,6,3583.4,0.149,18291.34,5079.82
+ORD-00691,2024-10-18,West,Rajasthan,Home,Furniture,Consumer,Online,7,6041.28,0.106,37802.8,5526.12
+ORD-00692,2024-06-26,North,Punjab,Home,Decor,Corporate,Online,1,5540.67,0.084,5077.47,1163.66
+ORD-00693,2024-10-27,West,Rajasthan,Electronics,Audio,Home Office,Online,10,23681.65,0.13,205966.92,25480.62
+ORD-00694,2023-10-10,East,Odisha,Fashion,Footwear,Corporate,Online,10,2220.18,0.101,19956.39,4781.83
+ORD-00695,2024-03-05,South,Tamil Nadu,Fashion,Men,Consumer,Online,10,3295.06,0.159,27726.22,7282.27
+ORD-00696,2023-11-13,East,Odisha,Fashion,Footwear,Consumer,Online,7,1303.63,0.127,7963.64,2161.5
+ORD-00697,2025-06-16,South,Tamil Nadu,Fashion,Women,Consumer,Offline,2,1501.52,0.09,2731.47,748.62
+ORD-00698,2023-09-19,South,Tamil Nadu,Home,Kitchen,Home Office,Online,11,6944.55,0.049,72672.5,12601.62
+ORD-00699,2023-01-13,East,Jharkhand,Home,Decor,Corporate,Online,7,9313.77,0.148,55515.66,10489.9
+ORD-00700,2024-08-31,East,Jharkhand,Home,Decor,Corporate,Offline,2,6560.23,0.119,11559.38,2079.79
+ORD-00701,2024-11-28,East,Jharkhand,Office,Chairs,Corporate,Online,1,5158.85,0.144,4415.3,882.85
+ORD-00702,2023-04-19,North,Punjab,Fashion,Footwear,Corporate,Offline,10,2659.51,0.202,21212.49,5792.77
+ORD-00703,2023-06-05,East,Bihar,Electronics,Phones,Consumer,Offline,6,20895.56,0.137,108247.02,13614.69
+ORD-00704,2024-11-09,East,West Bengal,Office,Stationery,Home Office,Online,10,9554.8,0.165,79796.02,16936.83
+ORD-00705,2024-01-21,South,Tamil Nadu,Electronics,Laptops,Consumer,Offline,5,17458.27,0.109,77793.73,12944.55
+ORD-00706,2025-03-10,West,Gujarat,Home,Storage,Corporate,Offline,1,6114.57,0.072,5674.97,1045.14
+ORD-00707,2024-06-06,North,Punjab,Home,Kitchen,Consumer,Online,1,9599.2,0.13,8349.69,1723.12
+ORD-00708,2025-02-13,West,Maharashtra,Home,Furniture,Home Office,Online,9,7723.08,0.105,62189.05,11386.12
+ORD-00709,2025-01-26,South,Telangana,Home,Storage,Consumer,Online,7,8433.25,0.15,50203.65,9784.84
+ORD-00710,2023-05-05,North,Delhi,Fashion,Men,Corporate,Online,6,1454.82,0.064,8170.96,2550.09
+ORD-00711,2023-06-07,North,Delhi,Electronics,Accessories,Consumer,Offline,6,21061.57,0.0,126369.44,18933.27
+ORD-00712,2024-03-24,East,West Bengal,Electronics,Phones,Corporate,Offline,7,13479.59,0.101,84795.15,10927.97
+ORD-00713,2023-12-15,North,Haryana,Electronics,Accessories,Home Office,Offline,8,14493.27,0.16,97424.15,12826.52
+ORD-00714,2024-01-27,North,Punjab,Fashion,Kids,Consumer,Online,1,3873.67,0.142,3324.09,955.36
+ORD-00715,2024-03-06,South,Kerala,Office,Stationery,Consumer,Online,6,5003.22,0.05,28521.52,5568.47
+ORD-00716,2023-11-29,North,Punjab,Electronics,Audio,Consumer,Online,1,19420.78,0.112,17246.96,2240.2
+ORD-00717,2023-09-25,South,Karnataka,Electronics,Laptops,Home Office,Online,10,15584.54,0.047,148597.45,21502.31
+ORD-00718,2023-06-17,West,Maharashtra,Fashion,Women,Corporate,Offline,7,3277.64,0.11,20411.97,3800.71
+ORD-00719,2024-11-30,West,Gujarat,Home,Decor,Consumer,Online,3,8127.32,0.158,20525.55,3927.33
+ORD-00720,2023-03-30,South,Telangana,Fashion,Men,Consumer,Online,7,2351.32,0.115,14563.0,3032.9
+ORD-00721,2024-11-01,South,Telangana,Fashion,Women,Home Office,Online,7,1920.62,0.163,11256.49,2206.27
+ORD-00722,2023-12-24,East,Bihar,Home,Storage,Consumer,Online,5,5982.72,0.105,26777.03,5502.64
+ORD-00723,2024-09-17,North,Delhi,Fashion,Kids,Consumer,Online,9,3198.91,0.117,25421.36,8054.17
+ORD-00724,2024-07-11,East,Odisha,Electronics,Phones,Corporate,Online,5,15007.36,0.219,58568.64,8081.07
+ORD-00725,2024-01-20,South,Karnataka,Electronics,Accessories,Consumer,Offline,5,20752.98,0.054,98165.4,11351.15
+ORD-00726,2023-12-27,East,West Bengal,Fashion,Women,Corporate,Online,5,2818.38,0.152,11947.1,3706.1
+ORD-00727,2023-12-10,North,Haryana,Home,Kitchen,Consumer,Online,1,7127.19,0.0,7127.19,1771.69
+ORD-00728,2023-05-14,North,Punjab,Home,Kitchen,Home Office,Online,5,7579.4,0.065,35436.08,5649.2
+ORD-00729,2023-03-29,North,Haryana,Fashion,Women,Home Office,Online,11,1339.6,0.103,13214.16,3412.01
+ORD-00730,2024-08-06,North,Delhi,Electronics,Laptops,Home Office,Online,11,17889.79,0.104,176366.97,22067.26
+ORD-00731,2024-02-27,South,Karnataka,Office,Printers,Home Office,Online,10,8349.02,0.084,76481.45,16135.34
+ORD-00732,2023-04-11,South,Tamil Nadu,Electronics,Laptops,Consumer,Offline,8,14715.93,0.024,114949.93,14180.34
+ORD-00733,2023-06-03,North,Uttar Pradesh,Electronics,Laptops,Corporate,Online,1,14370.74,0.159,12084.54,1816.45
+ORD-00734,2023-02-02,North,Haryana,Electronics,Laptops,Consumer,Online,9,20229.74,0.046,173603.51,26987.91
+ORD-00735,2024-12-12,East,West Bengal,Home,Storage,Home Office,Offline,10,7568.6,0.178,62206.32,11155.92
+ORD-00736,2025-04-26,North,Uttar Pradesh,Fashion,Footwear,Consumer,Offline,8,3658.38,0.048,27864.63,6520.95
+ORD-00737,2025-02-07,North,Delhi,Office,Monitors,Consumer,Offline,10,4138.16,0.129,36026.09,7853.14
+ORD-00738,2023-05-23,North,Haryana,Home,Furniture,Corporate,Online,6,8071.72,0.0,48430.3,9109.57
+ORD-00739,2024-11-02,West,Gujarat,Home,Furniture,Consumer,Offline,9,7390.85,0.042,63749.79,11565.8
+ORD-00740,2024-06-12,South,Karnataka,Fashion,Footwear,Consumer,Online,5,2156.96,0.17,8946.16,1959.56
+ORD-00741,2025-06-27,West,Maharashtra,Home,Storage,Consumer,Online,11,4877.84,0.109,47810.1,8462.95
+ORD-00742,2025-05-20,North,Uttar Pradesh,Home,Storage,Consumer,Online,4,5802.11,0.127,20264.79,4711.11
+ORD-00743,2024-05-31,South,Tamil Nadu,Home,Decor,Consumer,Offline,10,5761.04,0.131,50045.92,8191.33
+ORD-00744,2023-11-24,North,Haryana,Office,Printers,Home Office,Offline,1,6375.6,0.118,5622.91,1124.32
+ORD-00745,2024-09-05,West,Gujarat,Home,Kitchen,Corporate,Offline,5,7032.81,0.118,31016.94,5618.6
+ORD-00746,2024-08-23,East,Odisha,Electronics,Audio,Consumer,Online,11,18025.72,0.163,165917.32,22880.54
+ORD-00747,2023-12-10,East,West Bengal,Fashion,Footwear,Consumer,Online,6,2022.4,0.177,9989.14,2783.06
+ORD-00748,2025-01-12,North,Haryana,Electronics,Phones,Home Office,Online,8,16761.88,0.211,105842.97,15354.0
+ORD-00749,2023-12-27,West,Rajasthan,Office,Printers,Consumer,Online,2,3911.48,0.121,6879.38,1260.48
+ORD-00750,2024-02-15,North,Punjab,Home,Decor,Corporate,Online,8,7082.49,0.063,53110.05,10739.96
+ORD-00751,2023-04-29,South,Telangana,Home,Furniture,Consumer,Online,7,11963.02,0.114,74205.84,13847.18
+ORD-00752,2025-04-15,West,Gujarat,Office,Stationery,Consumer,Offline,7,10629.47,0.111,66138.14,11428.88
+ORD-00753,2023-01-17,North,Delhi,Home,Decor,Corporate,Offline,2,6125.68,0.154,10360.89,1899.16
+ORD-00754,2023-09-27,South,Kerala,Fashion,Kids,Corporate,Online,6,3382.21,0.092,18426.64,6374.93
+ORD-00755,2023-10-30,East,Bihar,Home,Kitchen,Home Office,Online,10,10356.02,0.032,100255.65,18059.49
+ORD-00756,2024-11-02,North,Haryana,Office,Monitors,Consumer,Online,7,6533.45,0.148,38987.74,10842.87
+ORD-00757,2024-01-21,South,Kerala,Home,Storage,Home Office,Offline,1,6595.88,0.085,6034.34,1007.02
+ORD-00758,2025-06-07,South,Tamil Nadu,Office,Printers,Corporate,Offline,3,6431.25,0.152,16361.74,3504.08
+ORD-00759,2024-08-21,South,Karnataka,Home,Kitchen,Corporate,Offline,1,9008.92,0.082,8274.59,1438.86
+ORD-00760,2023-10-26,North,Delhi,Office,Printers,Corporate,Online,1,6638.32,0.108,5919.7,1427.64
+ORD-00761,2023-07-07,West,Maharashtra,Home,Furniture,Corporate,Online,9,6697.81,0.16,50614.05,10675.79
+ORD-00762,2023-07-12,South,Tamil Nadu,Electronics,Phones,Home Office,Online,4,17353.27,0.122,60963.05,7864.7
+ORD-00763,2023-09-23,South,Karnataka,Fashion,Footwear,Consumer,Online,6,4408.33,0.097,23871.7,6810.69
+ORD-00764,2023-06-06,West,Rajasthan,Office,Stationery,Home Office,Online,3,5896.4,0.1,15911.76,3030.76
+ORD-00765,2023-02-17,East,West Bengal,Electronics,Accessories,Home Office,Online,1,16658.15,0.141,14308.15,1982.02
+ORD-00766,2025-02-04,South,Telangana,Electronics,Accessories,Consumer,Online,10,20920.01,0.057,197349.82,23368.55
+ORD-00767,2024-06-29,South,Telangana,Home,Decor,Consumer,Online,9,8339.08,0.098,67677.7,12378.42
+ORD-00768,2025-03-30,South,Kerala,Home,Furniture,Consumer,Offline,7,5396.31,0.064,35346.73,4851.33
+ORD-00769,2025-05-14,East,Bihar,Electronics,Accessories,Consumer,Online,7,19602.24,0.0,137215.65,19800.73
+ORD-00770,2023-01-04,East,Odisha,Fashion,Women,Corporate,Offline,5,1020.75,0.142,4378.49,1118.85
+ORD-00771,2024-01-03,North,Delhi,Electronics,Laptops,Consumer,Online,5,20251.62,0.175,83574.01,13075.63
+ORD-00772,2023-05-26,North,Delhi,Electronics,Laptops,Corporate,Online,1,18083.12,0.206,14356.57,2498.91
+ORD-00773,2024-10-21,North,Punjab,Office,Printers,Consumer,Online,7,6597.05,0.119,40687.98,8059.35
+ORD-00774,2025-01-07,East,West Bengal,Office,Chairs,Corporate,Online,8,7745.82,0.106,55386.45,13566.47
+ORD-00775,2024-07-25,West,Rajasthan,Fashion,Kids,Consumer,Online,11,3140.04,0.132,29965.22,8596.31
+ORD-00776,2024-10-02,East,Jharkhand,Electronics,Accessories,Corporate,Online,4,16639.2,0.108,59393.98,8046.46
+ORD-00777,2023-06-07,South,Kerala,Office,Monitors,Corporate,Online,4,5949.04,0.082,21854.33,4253.26
+ORD-00778,2024-04-20,East,Jharkhand,Home,Kitchen,Home Office,Online,4,3843.67,0.118,13561.05,2912.07
+ORD-00779,2024-12-21,West,Goa,Electronics,Laptops,Home Office,Online,3,18407.68,0.169,45907.62,5887.93
+ORD-00780,2023-10-20,North,Delhi,Home,Storage,Consumer,Online,10,7661.56,0.113,67949.25,9177.61
+ORD-00781,2023-02-05,West,Rajasthan,Home,Furniture,Home Office,Offline,4,8204.48,0.134,28433.62,5600.64
+ORD-00782,2024-05-23,North,Uttar Pradesh,Fashion,Women,Consumer,Online,6,388.79,0.105,2086.69,557.47
+ORD-00783,2025-04-14,North,Punjab,Office,Monitors,Consumer,Online,10,5578.29,0.104,49976.44,8424.64
+ORD-00784,2024-03-26,South,Tamil Nadu,Electronics,Accessories,Consumer,Online,10,17923.93,0.204,142602.84,13975.08
+ORD-00785,2024-01-06,West,Rajasthan,Home,Decor,Consumer,Online,5,7103.15,0.151,30138.4,5523.36
+ORD-00786,2024-01-17,South,Tamil Nadu,Electronics,Phones,Consumer,Offline,9,16872.5,0.143,130125.91,18841.13
+ORD-00787,2024-02-26,North,Haryana,Electronics,Audio,Corporate,Offline,5,21718.73,0.023,106140.14,13146.24
+ORD-00788,2023-10-30,West,Maharashtra,Electronics,Laptops,Corporate,Online,2,13127.4,0.098,23690.76,3397.35
+ORD-00789,2024-02-03,South,Tamil Nadu,Office,Chairs,Consumer,Online,4,6067.9,0.139,20894.01,5781.41
+ORD-00790,2024-12-29,West,Maharashtra,Home,Decor,Corporate,Online,11,6770.28,0.07,69289.89,15665.0
+ORD-00791,2024-03-19,West,Gujarat,Home,Kitchen,Corporate,Online,11,6766.94,0.117,65720.01,13654.9
+ORD-00792,2025-06-10,North,Haryana,Home,Decor,Consumer,Online,8,9694.0,0.149,65986.08,12690.68
+ORD-00793,2023-03-19,East,West Bengal,Fashion,Women,Corporate,Offline,4,4669.19,0.1,16816.07,3998.35
+ORD-00794,2023-12-08,North,Haryana,Home,Decor,Consumer,Online,9,7542.34,0.102,60950.58,10792.39
+ORD-00795,2023-09-27,South,Telangana,Office,Printers,Corporate,Online,1,7262.82,0.148,6190.56,1312.76
+ORD-00796,2025-05-16,East,Odisha,Home,Furniture,Consumer,Online,2,7153.69,0.072,13281.15,1894.71
+ORD-00797,2023-01-23,West,Gujarat,Office,Monitors,Consumer,Online,9,5274.47,0.109,42285.42,10798.17
+ORD-00798,2024-06-07,East,Bihar,Fashion,Footwear,Corporate,Online,6,1852.95,0.107,9930.75,2606.1
+ORD-00799,2023-08-27,North,Delhi,Office,Monitors,Home Office,Offline,6,3036.78,0.18,14947.57,2823.0
+ORD-00800,2025-06-22,West,Maharashtra,Electronics,Phones,Consumer,Offline,5,19449.83,0.004,96852.23,10206.94
+ORD-00801,2024-02-28,South,Karnataka,Home,Furniture,Consumer,Online,7,9913.01,0.108,61925.48,12540.57
+ORD-00802,2023-07-16,South,Tamil Nadu,Home,Kitchen,Consumer,Online,6,6254.8,0.104,33635.5,7301.12
+ORD-00803,2024-04-23,East,Odisha,Home,Decor,Consumer,Online,5,6215.69,0.103,27883.15,5934.61
+ORD-00804,2024-04-01,West,Maharashtra,Electronics,Audio,Consumer,Offline,8,15521.12,0.023,121352.23,15080.49
+ORD-00805,2024-10-03,South,Telangana,Fashion,Kids,Corporate,Online,11,1242.81,0.143,11716.13,2296.36
+ORD-00806,2023-02-28,West,Goa,Electronics,Audio,Home Office,Online,7,17748.73,0.103,111388.67,12390.13
+ORD-00807,2023-03-07,South,Kerala,Fashion,Footwear,Corporate,Offline,8,1268.36,0.154,8587.68,2017.68
+ORD-00808,2023-12-04,South,Kerala,Fashion,Footwear,Consumer,Online,10,2223.82,0.153,18834.99,5261.56
+ORD-00809,2023-05-31,West,Rajasthan,Home,Kitchen,Consumer,Online,4,7782.26,0.097,28099.95,4370.67
+ORD-00810,2023-08-26,East,West Bengal,Fashion,Footwear,Corporate,Online,7,3744.09,0.102,23527.29,5962.58
+ORD-00811,2024-08-12,North,Uttar Pradesh,Fashion,Women,Consumer,Online,4,2526.78,0.107,9027.67,2084.98
+ORD-00812,2024-06-28,West,Rajasthan,Fashion,Footwear,Corporate,Offline,10,3539.4,0.078,32618.35,7174.39
+ORD-00813,2023-01-30,South,Karnataka,Home,Kitchen,Consumer,Offline,4,6003.49,0.117,21199.02,3610.96
+ORD-00814,2023-11-22,East,West Bengal,Home,Furniture,Consumer,Online,6,6442.42,0.139,33272.99,4837.31
+ORD-00815,2024-10-03,North,Uttar Pradesh,Home,Storage,Consumer,Offline,10,6276.1,0.135,54313.62,8687.49
+ORD-00816,2023-06-29,North,Uttar Pradesh,Electronics,Laptops,Consumer,Online,9,15313.27,0.132,119575.16,16851.48
+ORD-00817,2024-06-04,North,Uttar Pradesh,Electronics,Phones,Home Office,Online,9,23864.33,0.173,177631.69,25887.15
+ORD-00818,2024-12-27,West,Goa,Fashion,Women,Home Office,Online,9,2287.06,0.13,17901.82,5704.55
+ORD-00819,2025-02-01,West,Maharashtra,Electronics,Phones,Consumer,Online,11,17741.23,0.209,154423.2,19056.11
+ORD-00820,2025-06-09,West,Goa,Home,Decor,Consumer,Online,1,2740.86,0.0,2740.86,620.16
+ORD-00821,2025-04-24,South,Kerala,Home,Furniture,Corporate,Online,8,6328.67,0.121,44524.89,7181.84
+ORD-00822,2024-07-12,South,Tamil Nadu,Electronics,Accessories,Corporate,Online,2,21866.08,0.124,38317.46,5131.76
+ORD-00823,2023-04-14,East,West Bengal,Electronics,Phones,Consumer,Offline,11,17738.97,0.138,168212.64,21697.3
+ORD-00824,2025-05-27,South,Karnataka,Office,Printers,Consumer,Online,3,6001.88,0.126,15735.84,2575.94
+ORD-00825,2025-03-23,North,Uttar Pradesh,Home,Decor,Consumer,Online,1,5351.18,0.118,4718.76,1030.25
+ORD-00826,2023-09-07,West,Rajasthan,Office,Printers,Corporate,Online,5,4469.64,0.125,19563.32,3526.9
+ORD-00827,2023-12-26,South,Telangana,Office,Stationery,Consumer,Offline,9,4494.66,0.118,35679.53,6309.3
+ORD-00828,2025-01-07,West,Rajasthan,Fashion,Men,Consumer,Online,9,3116.54,0.227,21684.36,4587.44
+ORD-00829,2024-05-03,West,Gujarat,Fashion,Footwear,Consumer,Online,4,1219.65,0.11,4342.01,1406.49
+ORD-00830,2023-11-02,West,Gujarat,Home,Storage,Consumer,Online,1,7328.37,0.05,6962.48,1484.2
+ORD-00831,2024-02-06,North,Uttar Pradesh,Home,Storage,Corporate,Online,9,6691.96,0.115,53274.23,8860.84
+ORD-00832,2025-01-05,West,Maharashtra,Fashion,Footwear,Consumer,Offline,5,4259.94,0.118,18787.04,6033.69
+ORD-00833,2025-03-10,South,Telangana,Office,Printers,Consumer,Online,5,5925.59,0.103,26573.08,6390.86
+ORD-00834,2024-08-30,South,Kerala,Electronics,Laptops,Corporate,Online,3,19138.95,0.193,46341.75,6780.08
+ORD-00835,2024-01-01,North,Uttar Pradesh,Fashion,Footwear,Consumer,Offline,4,1448.23,0.066,5413.08,1751.81
+ORD-00836,2024-10-26,North,Uttar Pradesh,Home,Storage,Corporate,Offline,9,9575.41,0.052,81695.11,13757.23
+ORD-00837,2025-06-23,East,Odisha,Home,Kitchen,Corporate,Offline,1,5059.15,0.054,4787.93,907.87
+ORD-00838,2024-01-16,South,Tamil Nadu,Home,Kitchen,Corporate,Online,6,5329.24,0.124,28016.75,5698.99
+ORD-00839,2025-03-15,West,Goa,Home,Storage,Consumer,Online,5,4431.79,0.041,21250.11,3835.31
+ORD-00840,2024-09-21,West,Gujarat,Home,Kitchen,Corporate,Online,2,7243.01,0.087,13226.88,3070.2
+ORD-00841,2023-12-22,West,Gujarat,Electronics,Audio,Home Office,Offline,9,19918.35,0.082,164548.76,26781.42
+ORD-00842,2024-09-23,West,Rajasthan,Home,Decor,Consumer,Online,6,9688.49,0.124,50927.16,9087.4
+ORD-00843,2025-05-08,East,Jharkhand,Fashion,Kids,Consumer,Offline,10,2614.52,0.138,22549.92,4198.79
+ORD-00844,2024-10-14,South,Tamil Nadu,Home,Storage,Corporate,Online,2,7438.21,0.17,12349.38,2529.07
+ORD-00845,2024-12-14,West,Goa,Electronics,Laptops,Consumer,Online,9,16564.14,0.195,120040.41,16873.2
+ORD-00846,2024-07-06,West,Gujarat,Office,Chairs,Consumer,Offline,7,6789.6,0.127,41500.9,6071.58
+ORD-00847,2023-05-10,West,Maharashtra,Fashion,Men,Corporate,Online,6,3563.1,0.006,21248.95,6475.68
+ORD-00848,2024-04-13,East,West Bengal,Home,Kitchen,Corporate,Online,10,6783.82,0.164,56727.17,12181.59
+ORD-00849,2023-07-11,North,Uttar Pradesh,Electronics,Accessories,Consumer,Online,5,13787.84,0.162,57799.22,7428.22
+ORD-00850,2025-04-12,South,Tamil Nadu,Electronics,Audio,Corporate,Online,8,18949.36,0.182,124010.96,13899.34
+ORD-00851,2023-05-26,East,West Bengal,Electronics,Phones,Consumer,Offline,2,19455.88,0.108,34706.8,3936.09
+ORD-00852,2025-04-13,West,Maharashtra,Home,Furniture,Corporate,Online,3,7311.05,0.063,20556.4,3694.73
+ORD-00853,2023-01-30,North,Haryana,Fashion,Footwear,Consumer,Online,2,2964.77,0.1,5334.08,1313.99
+ORD-00854,2025-03-12,North,Delhi,Fashion,Footwear,Consumer,Online,2,2119.01,0.102,3803.92,1437.88
+ORD-00855,2023-10-21,South,Kerala,Office,Stationery,Home Office,Online,8,4361.93,0.165,29121.88,6204.07
+ORD-00856,2023-10-26,West,Goa,Fashion,Kids,Home Office,Online,4,2100.0,0.151,7135.23,2360.24
+ORD-00857,2023-03-16,West,Gujarat,Fashion,Women,Consumer,Offline,3,1373.89,0.075,3810.49,1047.22
+ORD-00858,2024-08-08,North,Haryana,Electronics,Accessories,Consumer,Online,10,18417.88,0.052,174667.96,31021.93
+ORD-00859,2024-05-28,South,Karnataka,Electronics,Phones,Consumer,Offline,8,19110.98,0.075,141478.61,20564.11
+ORD-00860,2024-06-08,South,Tamil Nadu,Electronics,Laptops,Consumer,Offline,8,18510.55,0.11,131773.39,15898.23
+ORD-00861,2023-05-13,North,Uttar Pradesh,Fashion,Men,Home Office,Offline,6,1627.85,0.045,9327.07,2948.2
+ORD-00862,2023-09-29,South,Kerala,Electronics,Phones,Home Office,Online,1,19847.36,0.147,16932.25,2396.68
+ORD-00863,2024-07-28,West,Maharashtra,Electronics,Phones,Corporate,Online,9,17249.71,0.064,145375.31,20894.89
+ORD-00864,2023-04-28,North,Delhi,Electronics,Phones,Home Office,Offline,9,17787.26,0.036,154284.68,22522.82
+ORD-00865,2023-11-21,South,Tamil Nadu,Home,Kitchen,Consumer,Online,1,7863.1,0.073,7287.97,1575.44
+ORD-00866,2025-05-24,West,Goa,Fashion,Kids,Corporate,Online,2,3553.45,0.203,5661.85,1595.15
+ORD-00867,2024-10-06,South,Tamil Nadu,Electronics,Phones,Consumer,Online,8,15196.02,0.143,104143.35,11709.75
+ORD-00868,2024-03-28,East,West Bengal,Home,Storage,Home Office,Online,11,5454.7,0.115,53105.15,10244.49
+ORD-00869,2024-01-24,South,Telangana,Home,Furniture,Consumer,Offline,5,8892.97,0.137,38392.37,6492.98
+ORD-00870,2025-03-13,East,West Bengal,Fashion,Footwear,Consumer,Online,8,3054.35,0.213,19227.17,5764.53
+ORD-00871,2023-09-02,South,Tamil Nadu,Office,Monitors,Consumer,Offline,7,9891.5,0.067,64578.03,11998.31
+ORD-00872,2025-01-05,North,Haryana,Electronics,Accessories,Home Office,Online,10,14096.01,0.147,120210.82,15828.67
+ORD-00873,2023-09-08,East,Odisha,Fashion,Men,Consumer,Online,5,2849.76,0.077,13149.76,3831.22
+ORD-00874,2023-12-20,South,Karnataka,Office,Monitors,Home Office,Online,6,6294.99,0.09,34368.4,6931.4
+ORD-00875,2023-12-28,South,Telangana,Electronics,Phones,Consumer,Offline,5,18360.72,0.043,87812.26,11188.64
+ORD-00876,2025-06-30,East,Bihar,Home,Decor,Corporate,Online,6,6974.75,0.059,39369.53,7289.67
+ORD-00877,2023-12-01,South,Telangana,Fashion,Kids,Home Office,Offline,9,3687.14,0.149,28226.96,8266.33
+ORD-00878,2024-07-20,South,Tamil Nadu,Fashion,Women,Consumer,Offline,8,2171.41,0.179,14268.0,3706.03
+ORD-00879,2025-03-18,North,Haryana,Home,Kitchen,Consumer,Online,2,8067.31,0.11,14357.09,2749.27
+ORD-00880,2023-07-29,West,Maharashtra,Electronics,Audio,Consumer,Online,1,19551.78,0.189,15865.49,2186.23
+ORD-00881,2023-11-03,West,Maharashtra,Electronics,Phones,Home Office,Online,3,14643.12,0.154,37182.93,4765.43
+ORD-00882,2024-08-14,South,Kerala,Electronics,Laptops,Consumer,Offline,2,16898.41,0.103,30310.9,4847.29
+ORD-00883,2024-08-02,East,Jharkhand,Electronics,Audio,Consumer,Offline,3,16185.34,0.027,47256.02,4520.04
+ORD-00884,2025-03-25,North,Punjab,Electronics,Audio,Consumer,Online,10,16915.42,0.175,139631.91,19074.54
+ORD-00885,2023-04-30,West,Rajasthan,Home,Furniture,Consumer,Offline,6,5807.79,0.099,31393.5,4525.55
+ORD-00886,2025-04-03,North,Punjab,Office,Monitors,Corporate,Online,2,6031.95,0.129,10505.16,2847.48
+ORD-00887,2024-11-05,East,Odisha,Home,Kitchen,Home Office,Offline,1,2569.8,0.092,2333.26,472.31
+ORD-00888,2025-01-09,East,Bihar,Home,Kitchen,Home Office,Offline,7,6635.02,0.042,44476.61,7674.15
+ORD-00889,2023-01-16,West,Rajasthan,Electronics,Audio,Consumer,Offline,5,14384.23,0.105,64396.08,8139.61
+ORD-00890,2024-12-01,South,Karnataka,Fashion,Women,Corporate,Offline,4,3177.51,0.031,12316.41,2293.32
+ORD-00891,2024-02-19,North,Haryana,Home,Furniture,Consumer,Offline,6,7839.82,0.024,45894.97,8148.0
+ORD-00892,2025-04-02,East,Bihar,Office,Monitors,Consumer,Online,7,1793.87,0.065,11744.47,2879.63
+ORD-00893,2024-03-20,South,Tamil Nadu,Office,Stationery,Consumer,Offline,9,5905.6,0.098,47965.79,9792.91
+ORD-00894,2024-09-25,West,Gujarat,Fashion,Kids,Consumer,Online,10,2139.79,0.162,17931.75,5133.08
+ORD-00895,2023-07-04,West,Goa,Electronics,Audio,Consumer,Online,2,19588.78,0.069,36480.11,5245.77
+ORD-00896,2025-06-23,East,Odisha,Fashion,Women,Corporate,Online,5,150.0,0.1,674.71,198.5
+ORD-00897,2024-07-09,South,Karnataka,Home,Kitchen,Consumer,Offline,3,4981.48,0.0,14944.44,2258.39
+ORD-00898,2025-04-11,East,Odisha,Office,Chairs,Home Office,Online,1,7685.0,0.011,7597.47,1532.35
+ORD-00899,2023-02-11,North,Delhi,Home,Kitchen,Consumer,Online,4,5801.99,0.081,21320.09,4640.25
+ORD-00900,2024-06-16,North,Haryana,Electronics,Phones,Consumer,Online,6,19977.83,0.111,106515.1,15883.77
+ORD-00901,2024-08-28,South,Kerala,Fashion,Women,Consumer,Offline,9,3840.75,0.057,32596.23,9217.99
+ORD-00902,2024-01-24,North,Haryana,Office,Chairs,Consumer,Online,9,8794.26,0.141,67982.85,15972.64
+ORD-00903,2024-12-28,West,Goa,Electronics,Laptops,Consumer,Online,5,16993.53,0.091,77265.42,8556.45
+ORD-00904,2023-05-19,East,West Bengal,Office,Monitors,Corporate,Online,5,6496.24,0.154,27470.99,6165.04
+ORD-00905,2024-12-15,South,Kerala,Office,Chairs,Corporate,Online,1,6704.36,0.141,5761.09,1151.55
+ORD-00906,2024-05-08,South,Telangana,Electronics,Phones,Home Office,Online,10,18665.56,0.183,152442.13,23116.66
+ORD-00907,2023-09-22,South,Karnataka,Home,Decor,Home Office,Online,8,6836.42,0.119,48189.74,11002.47
+ORD-00908,2023-09-14,North,Punjab,Office,Chairs,Consumer,Online,8,8009.94,0.097,57857.07,14095.08
+ORD-00909,2025-03-12,South,Karnataka,Office,Stationery,Consumer,Offline,1,5243.78,0.078,4836.03,813.47
+ORD-00910,2024-11-27,South,Karnataka,Office,Printers,Home Office,Online,8,3332.09,0.163,22323.04,4905.84
+ORD-00911,2025-02-18,North,Uttar Pradesh,Fashion,Women,Corporate,Online,10,2426.75,0.1,21846.97,7199.86
+ORD-00912,2025-03-09,East,Jharkhand,Home,Decor,Consumer,Offline,6,6591.97,0.149,33671.96,6759.66
+ORD-00913,2025-06-05,North,Uttar Pradesh,Home,Furniture,Corporate,Online,9,4300.85,0.111,34429.17,6244.17
+ORD-00914,2024-05-20,South,Telangana,Home,Decor,Consumer,Online,8,6930.33,0.21,43810.48,9150.83
+ORD-00915,2025-04-20,West,Gujarat,Fashion,Men,Consumer,Offline,5,2910.12,0.141,12494.78,2326.53
+ORD-00916,2024-09-17,South,Karnataka,Electronics,Laptops,Corporate,Online,8,17950.74,0.117,126846.36,19445.19
+ORD-00917,2024-02-21,East,Bihar,Electronics,Phones,Consumer,Online,5,20253.62,0.089,92262.3,11231.64
+ORD-00918,2023-07-16,North,Haryana,Home,Furniture,Corporate,Online,3,10428.4,0.13,27202.97,6125.14
+ORD-00919,2024-11-17,East,Jharkhand,Electronics,Phones,Consumer,Offline,9,17487.64,0.049,149725.46,18710.06
+ORD-00920,2024-02-28,East,Bihar,Electronics,Audio,Consumer,Online,1,16134.7,0.044,15424.29,2238.45
+ORD-00921,2023-02-14,West,Maharashtra,Office,Chairs,Consumer,Online,2,7335.47,0.161,12310.37,3093.76
+ORD-00922,2023-10-28,West,Gujarat,Electronics,Laptops,Corporate,Online,8,17440.04,0.0,139520.36,18648.27
+ORD-00923,2025-04-09,South,Telangana,Home,Decor,Consumer,Offline,10,6097.96,0.132,52956.45,11677.83
+ORD-00924,2023-10-06,South,Kerala,Office,Printers,Corporate,Offline,3,5809.23,0.01,17250.02,2898.63
+ORD-00925,2023-05-21,North,Haryana,Office,Printers,Home Office,Offline,8,8681.35,0.112,61640.89,10787.64
+ORD-00926,2025-03-17,East,Bihar,Home,Storage,Consumer,Offline,9,5436.22,0.134,42373.75,7147.7
+ORD-00927,2023-07-20,North,Delhi,Electronics,Accessories,Consumer,Online,9,11828.67,0.109,94890.59,14986.93
+ORD-00928,2023-06-05,West,Maharashtra,Electronics,Phones,Consumer,Online,7,21257.01,0.129,129557.72,12696.66
+ORD-00929,2023-05-04,South,Kerala,Home,Storage,Consumer,Offline,11,3902.1,0.087,39202.9,6064.51
+ORD-00930,2024-08-20,East,Jharkhand,Fashion,Women,Consumer,Online,4,1199.97,0.132,4164.97,1155.71
+ORD-00931,2023-09-14,East,Jharkhand,Electronics,Accessories,Corporate,Online,7,24379.08,0.066,159378.44,22096.43
+ORD-00932,2025-02-12,North,Delhi,Home,Decor,Corporate,Offline,1,5214.51,0.188,4236.73,739.49
+ORD-00933,2023-12-24,South,Kerala,Office,Printers,Home Office,Offline,7,5267.39,0.139,31762.16,5446.69
+ORD-00934,2024-12-01,West,Rajasthan,Office,Stationery,Home Office,Online,7,4435.06,0.148,26447.16,6665.09
+ORD-00935,2023-11-09,North,Punjab,Electronics,Laptops,Home Office,Online,1,18285.87,0.139,15746.76,2360.49
+ORD-00936,2025-03-29,North,Haryana,Home,Furniture,Home Office,Online,9,8038.01,0.068,67409.29,13705.21
+ORD-00937,2023-04-03,South,Tamil Nadu,Electronics,Phones,Corporate,Offline,4,17979.46,0.114,63743.81,8235.78
+ORD-00938,2023-10-29,South,Telangana,Home,Kitchen,Consumer,Online,3,7884.16,0.18,19404.89,3030.36
+ORD-00939,2023-01-16,East,Bihar,Home,Kitchen,Consumer,Online,8,6695.1,0.082,49150.2,10624.55
+ORD-00940,2025-02-28,North,Uttar Pradesh,Electronics,Phones,Home Office,Online,5,19573.49,0.182,80030.18,14764.16
+ORD-00941,2023-08-02,West,Gujarat,Fashion,Kids,Consumer,Offline,11,3424.84,0.025,36734.11,8245.31
+ORD-00942,2025-04-08,North,Haryana,Electronics,Audio,Home Office,Online,8,16033.71,0.164,107273.45,14884.24
+ORD-00943,2024-02-06,West,Gujarat,Electronics,Phones,Consumer,Online,3,16971.66,0.146,43485.45,5345.77
+ORD-00944,2025-06-13,South,Karnataka,Office,Stationery,Consumer,Online,6,3922.68,0.046,22448.91,4482.26
+ORD-00945,2024-09-23,East,Odisha,Home,Furniture,Consumer,Offline,10,6044.42,0.163,50620.9,8129.02
+ORD-00946,2025-05-06,North,Punjab,Electronics,Phones,Home Office,Online,3,20114.96,0.174,49838.24,6431.72
+ORD-00947,2023-11-15,South,Tamil Nadu,Electronics,Audio,Consumer,Offline,1,19488.47,0.067,18184.52,2359.72
+ORD-00948,2024-10-23,West,Goa,Fashion,Women,Consumer,Online,7,3025.12,0.233,16231.7,4531.23
+ORD-00949,2024-11-05,West,Maharashtra,Home,Decor,Consumer,Offline,5,5751.27,0.0,28756.37,6542.16
+ORD-00950,2023-12-10,West,Goa,Home,Kitchen,Corporate,Online,5,5826.57,0.093,26424.8,5280.41
+ORD-00951,2023-01-16,West,Maharashtra,Electronics,Audio,Consumer,Online,1,17643.35,0.048,16801.14,2563.56
+ORD-00952,2023-02-10,South,Karnataka,Electronics,Accessories,Corporate,Online,4,17944.32,0.136,62024.47,8168.87
+ORD-00953,2025-03-28,North,Haryana,Home,Decor,Consumer,Offline,3,4533.34,0.183,11116.65,1677.72
+ORD-00954,2024-07-23,West,Maharashtra,Home,Decor,Consumer,Online,5,9547.54,0.124,41828.44,8496.79
+ORD-00955,2024-12-19,East,Bihar,Electronics,Audio,Consumer,Offline,8,19910.24,0.104,142644.01,15930.74
+ORD-00956,2024-09-21,West,Goa,Fashion,Men,Consumer,Online,7,2434.67,0.117,15056.02,4158.77
+ORD-00957,2023-07-24,North,Haryana,Office,Printers,Consumer,Online,6,4947.48,0.095,26873.31,7721.68
+ORD-00958,2024-07-23,North,Delhi,Office,Chairs,Consumer,Online,10,5575.46,0.181,45674.62,9368.71
+ORD-00959,2023-10-25,North,Delhi,Electronics,Audio,Corporate,Online,11,19012.18,0.035,201778.42,28877.31
+ORD-00960,2023-12-05,South,Telangana,Home,Furniture,Corporate,Online,11,9495.56,0.081,95953.25,22330.31
+ORD-00961,2023-05-30,East,West Bengal,Fashion,Women,Consumer,Offline,4,3323.74,0.091,12088.54,3279.2
+ORD-00962,2023-10-27,West,Rajasthan,Electronics,Phones,Corporate,Online,11,13931.98,0.113,135867.47,15073.03
+ORD-00963,2025-04-15,West,Maharashtra,Office,Stationery,Consumer,Online,9,5060.2,0.138,39246.76,6044.0
+ORD-00964,2023-12-07,South,Karnataka,Office,Printers,Consumer,Online,2,6387.19,0.148,10886.71,2281.67
+ORD-00965,2023-04-29,North,Uttar Pradesh,Office,Monitors,Corporate,Online,6,4283.21,0.184,20974.47,4990.85
+ORD-00966,2024-11-30,West,Goa,Office,Chairs,Home Office,Offline,8,8482.0,0.162,56893.68,13154.52
+ORD-00967,2025-02-24,South,Karnataka,Office,Stationery,Corporate,Online,8,7110.84,0.244,43005.92,8421.22
+ORD-00968,2023-12-05,West,Gujarat,Home,Furniture,Consumer,Online,7,8657.58,0.151,51469.39,10449.64
+ORD-00969,2023-12-21,West,Maharashtra,Electronics,Laptops,Corporate,Offline,2,18249.18,0.015,35946.99,4323.78
+ORD-00970,2024-02-23,West,Rajasthan,Electronics,Audio,Consumer,Offline,1,17602.92,0.02,17258.15,2755.79
+ORD-00971,2024-11-24,West,Goa,Fashion,Men,Corporate,Online,2,2400.59,0.157,4048.71,1045.94
+ORD-00972,2025-06-03,North,Punjab,Electronics,Accessories,Home Office,Offline,7,14619.17,0.118,90282.95,12462.46
+ORD-00973,2023-01-28,East,Jharkhand,Office,Stationery,Home Office,Online,10,8376.91,0.163,70114.35,13833.73
+ORD-00974,2024-09-29,South,Tamil Nadu,Fashion,Footwear,Corporate,Online,1,3084.41,0.068,2876.15,887.0
+ORD-00975,2023-03-29,South,Karnataka,Electronics,Accessories,Consumer,Offline,11,14782.21,0.074,150585.74,19910.79
+ORD-00976,2023-11-20,East,West Bengal,Electronics,Phones,Home Office,Offline,1,16160.67,0.135,13981.26,1957.06
+ORD-00977,2024-08-08,West,Maharashtra,Electronics,Accessories,Home Office,Online,9,16563.83,0.199,119374.38,13814.09
+ORD-00978,2023-06-06,South,Kerala,Office,Chairs,Corporate,Online,2,3548.29,0.099,6391.02,1261.13
+ORD-00979,2023-09-06,North,Uttar Pradesh,Fashion,Women,Consumer,Offline,3,2356.3,0.07,6572.47,2229.86
+ORD-00980,2025-02-01,North,Haryana,Electronics,Audio,Consumer,Online,4,14966.51,0.208,47419.72,5573.36
+ORD-00981,2024-06-18,East,West Bengal,Home,Decor,Consumer,Offline,5,8769.59,0.048,41723.72,7715.9
+ORD-00982,2023-02-25,West,Goa,Fashion,Women,Consumer,Online,6,2947.56,0.079,16287.7,5435.97
+ORD-00983,2023-09-29,North,Punjab,Office,Monitors,Corporate,Offline,2,5726.98,0.11,10198.72,1810.22
+ORD-00984,2024-04-01,South,Telangana,Office,Chairs,Consumer,Online,10,6945.12,0.057,65471.01,13065.95
+ORD-00985,2024-08-19,West,Maharashtra,Home,Kitchen,Corporate,Online,7,5923.77,0.125,36272.98,7359.37
+ORD-00986,2025-05-29,South,Telangana,Fashion,Footwear,Corporate,Online,9,2116.36,0.132,16540.7,4916.79
+ORD-00987,2024-10-15,West,Rajasthan,Home,Kitchen,Consumer,Offline,9,6341.33,0.091,51866.04,7765.41
+ORD-00988,2023-01-21,East,West Bengal,Electronics,Laptops,Consumer,Online,11,21279.17,0.11,208349.34,29848.68
+ORD-00989,2024-10-03,East,West Bengal,Fashion,Footwear,Corporate,Offline,3,2458.81,0.086,6738.39,1801.99
+ORD-00990,2024-08-18,East,Bihar,Home,Kitchen,Corporate,Online,5,7769.48,0.143,33293.38,8539.75
+ORD-00991,2024-04-12,West,Gujarat,Electronics,Laptops,Corporate,Online,10,19017.07,0.14,163515.88,22156.2
+ORD-00992,2023-06-08,East,Jharkhand,Office,Chairs,Corporate,Offline,1,7372.22,0.047,7022.3,1570.89
+ORD-00993,2023-01-04,West,Goa,Home,Decor,Consumer,Offline,1,6883.43,0.067,6424.51,1070.25
+ORD-00994,2024-05-22,West,Maharashtra,Home,Kitchen,Consumer,Online,8,4764.83,0.146,32554.91,4873.95
+ORD-00995,2023-10-29,South,Karnataka,Home,Decor,Home Office,Online,1,5708.86,0.09,5197.1,1054.79
+ORD-00996,2024-05-27,North,Delhi,Fashion,Men,Home Office,Online,5,2370.81,0.027,11531.25,3555.53
+ORD-00997,2023-08-14,East,Jharkhand,Electronics,Accessories,Corporate,Online,11,20160.97,0.061,208335.59,38991.46
+ORD-00998,2023-06-29,West,Maharashtra,Office,Monitors,Consumer,Online,2,5826.88,0.042,11160.53,3008.94
+ORD-00999,2025-02-10,South,Kerala,Fashion,Kids,Consumer,Offline,9,1057.02,0.094,8615.71,2001.74
+ORD-01000,2024-08-26,East,Bihar,Fashion,Footwear,Corporate,Offline,2,1818.42,0.0,3636.83,677.18
+ORD-01001,2025-05-20,West,Maharashtra,Home,Furniture,Consumer,Offline,11,6176.98,0.092,61703.69,11116.21
+ORD-01002,2024-02-20,East,Jharkhand,Fashion,Kids,Home Office,Online,5,2075.58,0.126,9066.46,3065.61
+ORD-01003,2023-01-09,North,Punjab,Home,Decor,Consumer,Online,6,3864.08,0.115,20513.85,4749.28
+ORD-01004,2025-02-12,East,Odisha,Fashion,Men,Consumer,Offline,6,2903.63,0.146,14871.41,3742.18
+ORD-01005,2025-06-15,East,Jharkhand,Home,Decor,Consumer,Online,9,7797.85,0.063,65772.34,13941.06
+ORD-01006,2023-02-16,East,Odisha,Electronics,Phones,Consumer,Online,9,18448.91,0.157,139939.46,19914.63
+ORD-01007,2025-02-24,North,Haryana,Fashion,Men,Consumer,Offline,10,1676.68,0.113,14876.08,3777.04
+ORD-01008,2023-06-12,North,Delhi,Fashion,Kids,Consumer,Online,4,2163.39,0.132,7514.57,2480.56
+ORD-01009,2023-08-03,East,Odisha,Electronics,Accessories,Corporate,Online,1,18198.51,0.131,15819.55,1981.57
+ORD-01010,2024-03-12,North,Delhi,Electronics,Accessories,Consumer,Online,11,20442.46,0.116,198881.1,23721.18
+ORD-01011,2023-04-29,North,Punjab,Fashion,Women,Consumer,Offline,10,3155.26,0.014,31123.01,10774.52
+ORD-01012,2025-06-12,North,Delhi,Home,Furniture,Consumer,Online,7,7527.99,0.157,44413.71,7721.61
+ORD-01013,2025-02-17,North,Punjab,Home,Decor,Corporate,Online,3,8143.92,0.15,20759.76,3477.92
+ORD-01014,2025-03-21,South,Tamil Nadu,Electronics,Laptops,Corporate,Offline,9,18744.56,0.155,142532.52,19540.16
+ORD-01015,2023-12-14,East,Bihar,Office,Chairs,Consumer,Online,5,6172.59,0.13,26859.63,6919.55
+ORD-01016,2024-12-13,West,Rajasthan,Home,Furniture,Consumer,Offline,1,4092.66,0.094,3708.81,875.7
+ORD-01017,2024-05-02,North,Delhi,Electronics,Phones,Consumer,Online,8,21719.87,0.16,145911.96,20535.38
+ORD-01018,2023-11-10,East,West Bengal,Electronics,Phones,Corporate,Online,4,17270.02,0.047,65865.93,9169.6
+ORD-01019,2024-09-25,North,Punjab,Electronics,Phones,Consumer,Online,6,13242.75,0.021,77810.93,10898.9
+ORD-01020,2025-01-02,East,Bihar,Office,Chairs,Consumer,Online,11,5205.16,0.198,45945.48,9616.41
+ORD-01021,2024-06-22,South,Kerala,Fashion,Women,Consumer,Online,9,2760.54,0.13,21622.67,6145.47
+ORD-01022,2023-11-02,East,Bihar,Electronics,Accessories,Consumer,Online,8,20139.57,0.077,148784.54,20015.87
+ORD-01023,2024-12-23,East,Bihar,Home,Decor,Corporate,Offline,4,9917.38,0.09,36085.66,6753.98
+ORD-01024,2023-05-06,North,Punjab,Electronics,Audio,Consumer,Online,7,20287.7,0.114,125892.09,16320.51
+ORD-01025,2023-04-10,West,Goa,Home,Storage,Consumer,Online,3,7198.66,0.122,18970.56,3081.65
+ORD-01026,2025-06-02,North,Delhi,Home,Furniture,Home Office,Online,9,4019.29,0.141,31074.93,4307.67
+ORD-01027,2023-05-02,South,Karnataka,Electronics,Accessories,Corporate,Online,5,15017.16,0.114,66501.5,11025.56
+ORD-01028,2023-10-27,North,Punjab,Fashion,Kids,Corporate,Online,7,1758.5,0.124,10784.14,2927.69
+ORD-01029,2023-05-27,North,Uttar Pradesh,Electronics,Laptops,Consumer,Offline,3,19004.37,0.121,50097.07,6107.2
+ORD-01030,2024-05-16,West,Goa,Office,Printers,Corporate,Offline,11,5378.34,0.032,57239.58,15889.22
+ORD-01031,2024-05-15,West,Maharashtra,Office,Chairs,Consumer,Online,9,150.0,0.123,1184.14,261.21
+ORD-01032,2024-08-06,North,Haryana,Office,Monitors,Home Office,Online,2,7381.22,0.091,13413.5,2426.57
+ORD-01033,2025-02-13,South,Karnataka,Fashion,Men,Corporate,Online,7,1913.06,0.131,11633.55,3363.27
+ORD-01034,2024-09-25,West,Rajasthan,Fashion,Men,Corporate,Online,7,1974.58,0.028,13431.73,4042.57
+ORD-01035,2023-06-25,North,Punjab,Home,Furniture,Consumer,Online,4,9351.61,0.122,32861.41,5086.4
+ORD-01036,2025-03-15,East,West Bengal,Home,Storage,Corporate,Online,10,8095.2,0.102,72727.81,14426.96
+ORD-01037,2024-03-04,South,Karnataka,Home,Decor,Home Office,Online,1,7828.65,0.099,7049.88,1346.75
+ORD-01038,2024-12-06,North,Haryana,Electronics,Laptops,Corporate,Offline,6,17703.59,0.07,98775.65,9196.01
+ORD-01039,2024-10-07,North,Punjab,Fashion,Kids,Consumer,Offline,1,2476.36,0.194,1995.89,549.42
+ORD-01040,2024-10-06,East,West Bengal,Electronics,Accessories,Consumer,Online,4,17255.06,0.112,61293.56,8004.29
+ORD-01041,2024-09-27,South,Karnataka,Electronics,Audio,Consumer,Offline,10,14529.04,0.019,142484.85,18976.67
+ORD-01042,2024-02-08,South,Kerala,Home,Storage,Consumer,Online,5,6235.8,0.093,28269.09,4287.18
+ORD-01043,2024-03-09,South,Kerala,Electronics,Accessories,Consumer,Online,7,21549.89,0.19,122160.66,17246.18
+ORD-01044,2024-03-04,East,Odisha,Fashion,Footwear,Consumer,Offline,4,3132.07,0.146,10704.84,2564.58
+ORD-01045,2025-02-25,North,Haryana,Office,Printers,Consumer,Online,4,5736.57,0.107,20480.69,3918.95
+ORD-01046,2023-03-04,West,Maharashtra,Fashion,Women,Consumer,Online,5,2507.29,0.044,11988.97,2701.51
+ORD-01047,2024-09-10,South,Kerala,Fashion,Women,Corporate,Online,8,858.52,0.12,6044.76,2192.8
+ORD-01048,2024-07-18,South,Kerala,Home,Furniture,Consumer,Online,2,6446.48,0.085,11790.67,2716.75
+ORD-01049,2025-02-19,South,Telangana,Electronics,Audio,Consumer,Online,1,18329.07,0.095,16592.83,2322.41
+ORD-01050,2023-01-29,West,Rajasthan,Home,Kitchen,Corporate,Online,8,4237.25,0.151,28782.85,4524.15
+ORD-01051,2023-03-06,North,Delhi,Office,Printers,Consumer,Online,9,5417.47,0.141,41870.06,11477.81
+ORD-01052,2023-11-30,South,Karnataka,Office,Chairs,Home Office,Online,8,7823.14,0.138,53977.83,12170.98
+ORD-01053,2024-12-24,East,Jharkhand,Home,Furniture,Corporate,Online,8,8305.67,0.11,59105.24,10638.32
+ORD-01054,2024-02-14,North,Uttar Pradesh,Office,Stationery,Consumer,Offline,8,6875.88,0.054,52043.15,13950.08
+ORD-01055,2024-07-08,West,Gujarat,Fashion,Women,Consumer,Offline,1,2344.88,0.006,2331.86,689.86
+ORD-01056,2025-01-24,East,Jharkhand,Home,Furniture,Consumer,Online,10,7326.67,0.155,61912.15,8618.49
+ORD-01057,2023-09-26,North,Uttar Pradesh,Electronics,Phones,Consumer,Online,1,13874.53,0.127,12117.07,1591.12
+ORD-01058,2023-10-08,South,Telangana,Home,Kitchen,Corporate,Offline,1,8283.56,0.145,7084.32,1490.24
+ORD-01059,2024-04-21,East,West Bengal,Electronics,Audio,Home Office,Offline,7,15026.24,0.054,99531.69,17077.61
+ORD-01060,2025-04-16,South,Kerala,Home,Kitchen,Corporate,Online,7,9444.75,0.143,56655.59,10148.07
+ORD-01061,2023-04-29,East,West Bengal,Electronics,Accessories,Corporate,Offline,9,16717.65,0.152,127541.58,20684.34
+ORD-01062,2023-01-28,West,Maharashtra,Electronics,Audio,Consumer,Online,1,14626.01,0.097,13212.01,1628.14
+ORD-01063,2025-04-23,East,West Bengal,Electronics,Accessories,Consumer,Online,10,22486.41,0.112,199680.2,25654.0
+ORD-01064,2024-07-01,South,Telangana,Electronics,Audio,Consumer,Offline,6,19778.24,0.109,105714.59,16737.06
+ORD-01065,2024-04-27,South,Karnataka,Home,Storage,Home Office,Online,9,4717.58,0.148,36163.51,8545.88
+ORD-01066,2024-03-29,North,Delhi,Home,Storage,Home Office,Online,7,8248.66,0.043,55278.63,8489.81
+ORD-01067,2023-05-12,West,Gujarat,Electronics,Audio,Corporate,Online,3,15263.24,0.148,39001.63,5962.38
+ORD-01068,2024-08-15,North,Haryana,Electronics,Laptops,Consumer,Online,8,16793.16,0.105,120202.97,15086.03
+ORD-01069,2023-01-29,West,Rajasthan,Fashion,Men,Consumer,Offline,6,1023.24,0.148,5233.48,1673.88
+ORD-01070,2023-08-06,North,Punjab,Home,Decor,Home Office,Online,6,5606.68,0.208,26656.42,3545.3
+ORD-01071,2023-09-22,North,Delhi,Home,Kitchen,Home Office,Offline,11,8380.19,0.105,82461.3,11153.0
+ORD-01072,2024-06-11,South,Tamil Nadu,Electronics,Accessories,Consumer,Offline,4,17479.57,0.098,63052.16,8281.72
+ORD-01073,2025-05-28,West,Maharashtra,Home,Kitchen,Corporate,Online,5,5192.61,0.136,22428.58,3410.81
+ORD-01074,2024-01-25,North,Uttar Pradesh,Office,Printers,Corporate,Offline,9,6373.33,0.0,57359.99,10914.69
+ORD-01075,2025-05-05,East,Bihar,Home,Kitchen,Consumer,Online,4,5951.63,0.008,23618.53,3816.57
+ORD-01076,2023-08-12,East,Jharkhand,Home,Kitchen,Consumer,Offline,4,7011.54,0.125,24545.55,3339.38
+ORD-01077,2023-08-04,East,West Bengal,Home,Storage,Consumer,Online,2,5166.5,0.179,8479.84,2175.08
+ORD-01078,2023-01-06,North,Uttar Pradesh,Electronics,Phones,Consumer,Online,11,15427.02,0.101,152480.04,23445.61
+ORD-01079,2025-04-05,West,Maharashtra,Fashion,Footwear,Consumer,Online,8,2870.69,0.129,19996.91,7389.41
+ORD-01080,2024-12-23,North,Punjab,Home,Furniture,Corporate,Offline,8,7632.73,0.114,54074.76,9833.51
+ORD-01081,2025-05-28,South,Tamil Nadu,Home,Decor,Consumer,Online,2,9192.45,0.07,17089.91,2972.22
+ORD-01082,2025-01-25,West,Goa,Office,Stationery,Consumer,Offline,3,5664.54,0.123,14908.48,4206.43
+ORD-01083,2024-02-02,North,Haryana,Office,Monitors,Consumer,Offline,3,6813.64,0.057,19279.02,5229.02
+ORD-01084,2024-03-04,South,Tamil Nadu,Fashion,Footwear,Corporate,Online,11,2885.65,0.173,26265.15,6620.54
+ORD-01085,2024-01-04,South,Telangana,Office,Chairs,Home Office,Online,1,1227.54,0.145,1050.04,267.73
+ORD-01086,2023-06-11,North,Haryana,Home,Furniture,Consumer,Offline,1,5907.45,0.043,5652.75,978.84
+ORD-01087,2024-04-30,South,Telangana,Office,Stationery,Corporate,Online,4,2932.13,0.041,11242.6,2025.57
+ORD-01088,2024-12-19,South,Tamil Nadu,Home,Decor,Home Office,Online,10,6577.16,0.174,54341.23,9632.74
+ORD-01089,2023-04-06,South,Telangana,Electronics,Accessories,Home Office,Offline,9,19051.21,0.106,153325.94,16210.41
+ORD-01090,2023-11-04,North,Punjab,Electronics,Laptops,Consumer,Online,8,17242.02,0.167,114946.8,13985.08
+ORD-01091,2025-03-09,East,West Bengal,Electronics,Accessories,Consumer,Online,5,13071.93,0.088,59631.47,8937.31
+ORD-01092,2024-08-21,North,Haryana,Electronics,Phones,Consumer,Offline,1,20381.99,0.085,18657.17,2178.42
+ORD-01093,2023-01-01,South,Karnataka,Fashion,Footwear,Consumer,Offline,5,1591.65,0.0,7958.23,2282.24
+ORD-01094,2024-04-07,North,Punjab,Office,Stationery,Corporate,Online,8,5249.99,0.073,38941.3,8671.15
+ORD-01095,2024-05-30,East,West Bengal,Electronics,Audio,Corporate,Offline,11,18502.06,0.086,186111.31,30987.72
+ORD-01096,2024-11-28,North,Haryana,Office,Monitors,Consumer,Offline,7,5472.51,0.163,32061.58,7172.31
+ORD-01097,2025-02-16,South,Karnataka,Home,Kitchen,Home Office,Online,9,7325.64,0.095,59692.38,15311.1
+ORD-01098,2024-04-14,West,Maharashtra,Fashion,Women,Consumer,Online,10,999.04,0.097,9018.17,2922.44
+ORD-01099,2025-03-07,West,Maharashtra,Fashion,Footwear,Corporate,Online,5,3288.76,0.093,14917.92,2945.57
+ORD-01100,2024-04-23,West,Gujarat,Electronics,Laptops,Corporate,Online,8,22099.85,0.228,136443.2,16069.99
+ORD-01101,2025-01-03,South,Karnataka,Home,Decor,Home Office,Online,6,5491.95,0.177,27109.07,3605.51
+ORD-01102,2023-02-01,West,Goa,Electronics,Phones,Corporate,Offline,5,14469.9,0.185,58988.41,6170.54
+ORD-01103,2024-08-13,South,Telangana,Home,Storage,Consumer,Offline,4,5527.75,0.068,20600.76,3288.58
+ORD-01104,2024-04-17,East,Bihar,Electronics,Laptops,Consumer,Online,8,18301.78,0.219,114390.9,11210.31
+ORD-01105,2023-07-05,West,Gujarat,Fashion,Women,Corporate,Online,1,1830.34,0.151,1554.54,312.6
+ORD-01106,2023-05-06,South,Telangana,Office,Printers,Consumer,Online,1,8335.15,0.282,5987.35,1558.24
+ORD-01107,2025-01-27,East,Jharkhand,Electronics,Accessories,Corporate,Online,2,20019.27,0.039,38460.64,4802.24
+ORD-01108,2023-01-18,East,Bihar,Fashion,Kids,Corporate,Offline,4,1115.81,0.0,4463.23,1176.73
+ORD-01109,2024-07-03,East,Jharkhand,Fashion,Women,Consumer,Offline,9,2214.4,0.135,17235.43,4460.58
+ORD-01110,2025-04-05,South,Kerala,Electronics,Phones,Consumer,Online,2,19318.64,0.031,37435.03,6351.08
+ORD-01111,2024-10-25,East,Bihar,Electronics,Accessories,Consumer,Online,6,18499.56,0.036,107016.92,11307.21
+ORD-01112,2024-06-04,North,Haryana,Home,Furniture,Corporate,Online,3,7919.47,0.114,21042.67,3432.55
+ORD-01113,2023-10-16,South,Telangana,Office,Stationery,Corporate,Online,9,5257.33,0.055,44725.32,9949.92
+ORD-01114,2024-04-11,North,Delhi,Fashion,Men,Consumer,Online,3,2021.97,0.091,5511.29,1690.34
+ORD-01115,2025-01-30,South,Karnataka,Electronics,Audio,Corporate,Online,2,22193.55,0.155,37492.7,5529.7
+ORD-01116,2025-06-18,North,Haryana,Electronics,Laptops,Corporate,Online,8,16822.22,0.163,112579.04,11184.16
+ORD-01117,2023-05-31,East,West Bengal,Electronics,Phones,Consumer,Online,4,17469.15,0.087,63799.4,8301.45
+ORD-01118,2024-08-06,North,Delhi,Electronics,Laptops,Corporate,Online,7,21974.61,0.141,132169.91,17441.54
+ORD-01119,2023-01-10,East,Bihar,Fashion,Men,Consumer,Offline,9,2044.95,0.062,17259.28,4199.32
+ORD-01120,2023-02-17,South,Tamil Nadu,Electronics,Phones,Consumer,Online,8,21341.13,0.086,156061.7,26040.13
+ORD-01121,2023-01-12,South,Tamil Nadu,Fashion,Kids,Consumer,Offline,6,1890.87,0.071,10536.44,3635.62
+ORD-01122,2023-03-30,North,Punjab,Electronics,Audio,Corporate,Online,4,18271.75,0.165,61037.17,9466.35
+ORD-01123,2025-06-14,South,Telangana,Office,Stationery,Consumer,Online,7,3229.71,0.168,18811.5,3603.0
+ORD-01124,2025-06-14,West,Rajasthan,Electronics,Laptops,Consumer,Online,1,22057.28,0.078,20344.77,3225.97
+ORD-01125,2023-01-30,North,Haryana,Office,Monitors,Corporate,Offline,2,8732.88,0.004,17404.47,3071.34
+ORD-01126,2024-10-01,South,Kerala,Fashion,Kids,Consumer,Online,11,2323.37,0.11,22757.52,7051.03
+ORD-01127,2024-12-23,South,Telangana,Electronics,Accessories,Home Office,Online,10,23045.28,0.082,211546.23,29577.6
+ORD-01128,2025-02-26,North,Delhi,Home,Furniture,Corporate,Online,10,5433.66,0.155,45926.48,7701.18
+ORD-01129,2024-10-07,West,Rajasthan,Home,Kitchen,Corporate,Online,5,5171.67,0.056,24408.21,5546.65
+ORD-01130,2025-01-31,West,Goa,Office,Chairs,Consumer,Offline,10,4405.45,0.103,39516.22,7902.68
+ORD-01131,2024-05-22,North,Delhi,Fashion,Kids,Consumer,Online,6,2186.05,0.202,10473.19,3110.32
+ORD-01132,2024-06-06,East,West Bengal,Electronics,Laptops,Home Office,Online,10,17534.62,0.05,166632.76,20696.39
+ORD-01133,2024-01-18,East,Bihar,Home,Furniture,Consumer,Online,3,6571.03,0.055,18632.2,3333.89
+ORD-01134,2024-01-23,East,West Bengal,Office,Stationery,Consumer,Online,4,6234.09,0.099,22466.51,5335.61
+ORD-01135,2024-01-29,East,Bihar,Home,Storage,Home Office,Offline,8,4075.35,0.085,29816.04,4021.43
+ORD-01136,2023-01-02,East,Jharkhand,Electronics,Phones,Home Office,Online,9,12948.15,0.082,106949.07,12230.01
+ORD-01137,2023-02-28,North,Punjab,Fashion,Women,Home Office,Online,3,3495.89,0.136,9065.73,2135.81
+ORD-01138,2023-12-10,East,Bihar,Electronics,Laptops,Corporate,Online,2,18252.53,0.125,31942.07,4201.68
+ORD-01139,2025-06-21,East,Bihar,Fashion,Footwear,Corporate,Offline,5,2428.92,0.055,11479.23,3144.35
+ORD-01140,2025-02-03,South,Karnataka,Electronics,Audio,Consumer,Offline,7,17449.8,0.071,113446.25,18731.36
+ORD-01141,2024-04-06,West,Gujarat,Fashion,Men,Consumer,Online,1,2500.59,0.088,2279.65,584.87
+ORD-01142,2024-04-29,South,Tamil Nadu,Home,Decor,Corporate,Online,9,7958.54,0.177,58937.91,15117.57
+ORD-01143,2023-08-10,East,Jharkhand,Fashion,Kids,Consumer,Online,5,150.0,0.126,655.38,178.49
+ORD-01144,2024-08-25,South,Tamil Nadu,Home,Kitchen,Home Office,Online,3,5062.53,0.152,12882.49,2356.86
+ORD-01145,2024-05-13,North,Delhi,Electronics,Accessories,Consumer,Online,2,19605.63,0.197,31483.88,4164.38
+ORD-01146,2024-01-04,North,Haryana,Electronics,Phones,Corporate,Online,10,19431.91,0.125,170016.49,27629.19
+ORD-01147,2024-01-31,South,Kerala,Electronics,Accessories,Home Office,Online,3,17926.78,0.1,48421.97,6694.9
+ORD-01148,2023-01-25,East,Jharkhand,Office,Monitors,Consumer,Online,6,7182.39,0.162,36121.25,8075.67
+ORD-01149,2023-09-05,West,Maharashtra,Fashion,Men,Corporate,Offline,5,1305.65,0.113,5789.33,1720.27
+ORD-01150,2023-01-08,East,Jharkhand,Home,Storage,Consumer,Online,3,4784.03,0.135,12408.74,2162.27
+ORD-01151,2024-03-16,South,Karnataka,Electronics,Laptops,Consumer,Offline,7,18474.98,0.14,111203.3,18938.75
+ORD-01152,2023-11-25,West,Rajasthan,Fashion,Women,Consumer,Online,6,2497.13,0.081,13770.91,3557.85
+ORD-01153,2024-10-07,North,Uttar Pradesh,Electronics,Laptops,Corporate,Online,1,16583.29,0.145,14174.52,2216.74
+ORD-01154,2025-04-23,South,Tamil Nadu,Electronics,Laptops,Corporate,Offline,4,19368.72,0.161,65013.39,10746.96
+ORD-01155,2024-09-24,North,Uttar Pradesh,Home,Decor,Consumer,Offline,3,6257.06,0.122,16473.13,2822.97
+ORD-01156,2024-11-13,North,Haryana,Home,Furniture,Home Office,Online,1,6124.62,0.134,5306.63,891.12
+ORD-01157,2024-01-15,East,Odisha,Electronics,Audio,Consumer,Offline,10,25247.0,0.143,216288.43,26373.95
+ORD-01158,2024-04-02,West,Goa,Electronics,Audio,Consumer,Online,10,17773.3,0.121,156193.66,25621.28
+ORD-01159,2024-02-23,South,Karnataka,Home,Decor,Consumer,Offline,6,7926.55,0.132,41275.87,8143.56
+ORD-01160,2023-07-06,North,Delhi,Office,Monitors,Consumer,Offline,8,5889.17,0.166,39295.23,7558.79
+ORD-01161,2024-01-04,South,Tamil Nadu,Office,Stationery,Consumer,Online,1,5627.63,0.085,5149.73,1076.0
+ORD-01162,2023-09-06,West,Maharashtra,Fashion,Women,Consumer,Online,7,3255.46,0.031,22075.67,6096.03
+ORD-01163,2023-07-02,East,Jharkhand,Office,Stationery,Corporate,Online,4,5033.24,0.032,19487.26,4185.26
+ORD-01164,2024-09-12,North,Punjab,Home,Furniture,Consumer,Online,6,5049.39,0.122,26597.74,4952.18
+ORD-01165,2023-03-12,South,Kerala,Electronics,Accessories,Consumer,Offline,8,20816.09,0.02,163207.99,22403.15
+ORD-01166,2023-03-27,West,Maharashtra,Fashion,Women,Consumer,Online,10,2900.51,0.107,25902.87,8905.45
+ORD-01167,2023-12-03,East,Jharkhand,Office,Monitors,Home Office,Offline,8,9639.95,0.106,68973.25,16646.94
+ORD-01168,2023-11-06,East,Odisha,Electronics,Laptops,Consumer,Online,4,17265.69,0.0,69062.78,10267.76
+ORD-01169,2023-02-01,East,West Bengal,Electronics,Accessories,Consumer,Online,5,18604.77,0.063,87197.12,13347.47
+ORD-01170,2023-05-24,East,Odisha,Fashion,Men,Consumer,Online,6,1915.44,0.214,9029.96,2589.3
+ORD-01171,2024-05-19,West,Gujarat,Fashion,Women,Consumer,Online,10,857.85,0.031,8315.47,2301.77
+ORD-01172,2023-10-12,North,Uttar Pradesh,Electronics,Audio,Corporate,Online,10,17973.14,0.053,170215.12,25212.95
+ORD-01173,2024-08-22,West,Rajasthan,Office,Chairs,Corporate,Online,4,6409.28,0.038,24670.18,4880.03
+ORD-01174,2024-05-04,North,Punjab,Home,Decor,Consumer,Offline,7,7964.2,0.079,51322.67,8883.85
+ORD-01175,2023-10-18,East,Jharkhand,Office,Printers,Consumer,Online,10,11516.51,0.053,109094.73,23550.47
+ORD-01176,2023-12-20,North,Punjab,Fashion,Women,Consumer,Offline,1,2327.81,0.058,2191.67,460.47
+ORD-01177,2023-09-29,North,Haryana,Office,Monitors,Consumer,Offline,6,2902.54,0.107,15552.02,2911.08
+ORD-01178,2023-06-04,North,Haryana,Fashion,Women,Consumer,Online,6,2813.83,0.104,15123.38,3876.28
+ORD-01179,2024-05-13,East,Jharkhand,Electronics,Audio,Consumer,Online,9,18535.85,0.128,145543.13,14602.65
+ORD-01180,2023-04-05,South,Kerala,Electronics,Audio,Consumer,Online,11,21192.7,0.141,200354.49,22986.73
+ORD-01181,2025-04-19,West,Goa,Electronics,Accessories,Consumer,Offline,6,15393.85,0.0,92363.11,10630.7
+ORD-01182,2025-02-23,West,Gujarat,Office,Printers,Consumer,Offline,1,6852.01,0.002,6839.33,1306.67
+ORD-01183,2023-01-17,North,Haryana,Electronics,Phones,Consumer,Online,3,18192.41,0.15,46368.98,8401.62
+ORD-01184,2023-10-03,South,Karnataka,Office,Chairs,Consumer,Offline,2,6450.45,0.134,11174.64,2461.98
+ORD-01185,2024-02-04,East,Bihar,Electronics,Laptops,Consumer,Offline,8,17388.13,0.061,130671.71,15560.49
+ORD-01186,2023-10-21,West,Maharashtra,Electronics,Laptops,Corporate,Online,5,18655.97,0.095,84445.88,15082.42
+ORD-01187,2024-02-09,South,Tamil Nadu,Home,Kitchen,Corporate,Online,10,6432.96,0.184,52495.67,9974.89
+ORD-01188,2024-11-09,East,Bihar,Electronics,Audio,Home Office,Offline,11,18587.78,0.089,186258.61,24602.53
+ORD-01189,2025-05-23,South,Telangana,Electronics,Audio,Consumer,Offline,5,15444.39,0.094,69950.23,9168.69
+ORD-01190,2023-03-23,East,Jharkhand,Fashion,Footwear,Consumer,Online,3,3438.69,0.16,8667.83,2798.96
+ORD-01191,2023-11-11,North,Haryana,Office,Stationery,Consumer,Online,2,6012.99,0.106,10748.45,2596.51
+ORD-01192,2024-03-05,South,Kerala,Fashion,Men,Corporate,Offline,9,2194.02,0.132,17142.48,5421.57
+ORD-01193,2023-04-05,East,West Bengal,Electronics,Accessories,Consumer,Online,9,16322.27,0.119,129424.74,15294.8
+ORD-01194,2023-01-09,North,Haryana,Home,Furniture,Consumer,Online,8,8462.89,0.16,56888.04,11299.77
+ORD-01195,2024-07-14,East,Jharkhand,Fashion,Kids,Corporate,Offline,7,1935.61,0.161,11367.79,2995.17
+ORD-01196,2023-03-09,West,Goa,Home,Decor,Corporate,Online,4,5375.39,0.165,17954.76,2658.03
+ORD-01197,2024-10-09,South,Telangana,Electronics,Laptops,Consumer,Online,3,19924.22,0.163,50012.35,6798.77
+ORD-01198,2023-10-14,West,Maharashtra,Office,Stationery,Home Office,Offline,9,7627.36,0.022,67156.47,13618.95
+ORD-01199,2023-04-01,West,Maharashtra,Home,Kitchen,Home Office,Offline,2,6532.65,0.0,13059.74,2104.95
+ORD-01200,2025-05-31,West,Gujarat,Home,Furniture,Corporate,Online,4,5803.43,0.039,22307.7,3570.55
