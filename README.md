@@ -24,7 +24,4 @@ If `data/sales_data.csv` does not exist, the app will generate it automatically 
 - `requirements.txt` — dependencies
 - `README.md` — instructions
 
-## Ideas for your resume
-- Built an interactive retail analytics dashboard in Streamlit
-- Performed KPI analysis and visualization on sales data
-- Implemented dynamic filtering and CSV export
+
